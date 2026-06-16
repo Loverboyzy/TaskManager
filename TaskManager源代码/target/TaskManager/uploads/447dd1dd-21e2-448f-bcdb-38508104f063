@@ -1,0 +1,4720 @@
+proxies:
+  - type: ss
+    server: www.360.com
+    port: 88
+    cipher: aes-256-gcm
+    password: txwl666
+    name: "\U0001F3F4‍☠️ Group: https://t.me/txwl233"
+  - type: ss
+    server: qq.com
+    port: 80
+    cipher: aes-256-gcm
+    password: txwl666
+    name: "\U0001F3F4‍☠️ Channel: https://t.me/txwl666"
+  - name: "\U0001F1FA\U0001F1F8 US_8 | ⬇️ 5.2MB/s"
+    type: vmess
+    server: cCc.922922.ShOp
+    port: 80
+    cipher: auto
+    uuid: bce0c7cb-08d1-46a7-b77b-7bff8b46252f
+    alterId: 0
+    tls: false
+    skip-cert-verify: true
+    network: ws
+    ws-opts:
+      path: /RkUUbqhA9GJZBROjL3Q5vTymr
+      headers:
+        Host: cCc.922922.ShOp
+    disable-sni: true
+    servername: ''
+  - name: "\U0001F1FA\U0001F1F8 US_4 | ⬇️ 3.2MB/s"
+    type: ss
+    server: 5.78.51.123
+    port: 1080
+    password: 8tmnvX5zYuWGVIDP2jglZw
+    cipher: chacha20-ietf-poly1305
+  - name: "\U0001F1EB\U0001F1F7 FR_5 | ⬇️ 1.6MB/s"
+    type: ss
+    server: 195.154.119.77
+    port: 989
+    password: f8f7aCzcPKbsF8p3
+    cipher: aes-256-cfb
+  - name: "\U0001F1E8\U0001F1E6 CA_8 | ⬇️ 4.1MB/s"
+    type: vless
+    server: 81.19.140.202
+    port: 60552
+    udp: true
+    uuid: ad6b2d75-1973-4c0d-8a5f-739f22628ffd
+    tls: true
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: QLOalXjMmrryGjcV7-jMDyWD2E7I23r9A95nqaP0Pho
+      short-id: e62fec30f1a0167e
+    client-fingerprint: chrome
+    servername: yandex.ru
+  - name: "\U0001F1FA\U0001F1F8 US_5 | ⬇️ 4.2MB/s"
+    type: vless
+    server: 107.174.82.102.sslip.io
+    port: 443
+    uuid: bb824a22-b7ce-427b-9ed6-1adf0751da02
+    tls: true
+    network: ws
+    ws-opts:
+      path: /wZo4jgWCAEcRugowKV
+      headers:
+        Host: 107.174.82.102.sslip.io
+    servername: 107.174.82.102.sslip.io
+  - name: "\U0001F1F3\U0001F1F1 NL_3 | ⬇️ 4.9MB/s"
+    type: vless
+    server: sssssssss.zabc.net
+    port: 2096
+    uuid: 9ea58ce3-e67a-4733-8518-cef0fc3bd626
+    tls: true
+    network: ws
+    ws-opts:
+      path: /api
+      headers:
+        Host: sssssssss.zabc.net
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    servername: sssssssss.zabc.net
+  - name: "\U0001F1FB\U0001F1F3 VN_6 | ⬇️ 1.5MB/s"
+    type: ss
+    server: 103.186.154.80
+    port: 38388
+    password: Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV
+    cipher: aes-256-cfb
+  - name: "\U0001F1FB\U0001F1F3 VN_5 | ⬇️ 1.2MB/s"
+    type: ss
+    server: 103.186.155.143
+    port: 38388
+    password: Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV
+    cipher: aes-256-cfb
+  - name: "\U0001F1FB\U0001F1F3 VN_3 | ⬇️ 1.4MB/s"
+    type: ss
+    server: 103.186.154.68
+    port: 38388
+    password: Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV
+    cipher: aes-256-cfb
+  - name: "\U0001F1FB\U0001F1F3 VN_8 | ⬇️ 1.0MB/s"
+    type: ss
+    server: 103.186.155.227
+    port: 38388
+    password: Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV
+    cipher: aes-256-cfb
+  - name: "\U0001F1FB\U0001F1F3 VN_2 | ⬇️ 1.4MB/s"
+    type: ss
+    server: 103.186.154.226
+    port: 38388
+    password: Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV
+    cipher: aes-256-cfb
+  - name: "\U0001F1FB\U0001F1F3 VN_7 | ⬇️ 1.4MB/s"
+    type: ss
+    server: 103.186.154.34
+    port: 38388
+    password: Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV
+    cipher: aes-256-cfb
+  - name: "\U0001F1FB\U0001F1F3 VN_4 | ⬇️ 1.2MB/s"
+    type: ss
+    server: 103.186.154.202
+    port: 38388
+    password: Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV
+    cipher: aes-256-cfb
+  - name: "\U0001F1FB\U0001F1F3 VN_1 | ⬇️ 1.1MB/s"
+    type: ss
+    server: 103.186.154.230
+    port: 38388
+    password: Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV
+    cipher: aes-256-cfb
+  - name: "\U0001F3F4‍☠️ 38.47.176.134"
+    type: vless
+    server: 38.47.176.134
+    port: 59967
+    uuid: a19fd311-c343-4b54-9ca3-fe6dcd84c0fc
+    tls: false
+    network: tcp
+  - name: "\U0001F1FA\U0001F1F8 US_10 | ⬇️ 5.5MB/s"
+    type: vless
+    server: 54d-bd0d-c3f111d0b879.664.qzz.io
+    port: 443
+    uuid: 0507fbcd-b983-43a7-8e1d-2c561960ad4f
+    tls: true
+    network: ws
+    ws-opts:
+      path: /a0XhDU2Cxr9noOhn
+      headers:
+        Host: 54D-Bd0D-c3F111D0b879.664.QZZ.iO
+    alpn:
+      - http/1.1
+    client-fingerprint: chrome
+    servername: 54D-Bd0D-c3F111D0b879.664.QZZ.iO
+  - name: "\U0001F3F4‍☠️ 95.164.45.122"
+    type: vless
+    server: 95.164.45.122
+    port: 50268
+    uuid: 005a5104-82c5-4a6b-b023-6e621ec9071d
+    tls: false
+    network: tcp
+  - name: "\U0001F3F4‍☠️ nkxiuhrq"
+    type: vless
+    server: 140.238.100.35
+    port: 40721
+    udp: true
+    uuid: bf3e8944-8d26-47de-8748-b9aa74cce974
+    tls: true
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: TUZgwzcTvoROSbgnqMh3WorXVMxQNIF2zsEM39FQbyk
+      short-id: df8611c07d
+    client-fingerprint: chrome
+    servername: yahoo.com
+  - name: "\U0001F1FA\U0001F1F8 US_7 | ⬇️ 4.2MB/s"
+    type: vless
+    server: 3.143.235.221
+    port: 32252
+    uuid: f0a44f8f-c01f-490c-a6eb-29106a2509a4
+    tls: true
+    network: grpc
+    grpc-opts:
+      grpc-service-name: www.bing.com
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    servername: 3.143.235.221
+  - name: "\U0001F3F4‍☠️ ❓Other_1 | ⬇️ 1.8MB/s"
+    type: vless
+    server: 104.24.158.194
+    port: 443
+    uuid: 29187857-4a1f-4d1e-88eb-0016771e0dbb
+    tls: true
+    network: ws
+    ws-opts:
+      path: /?BIA_TELEGRAM@AZARBAYJAB1_AZARBAYJAB1_AZARBAYJAB1_AZARBAYJAB1
+      headers:
+        Host: vless.hubp.de
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    servername: vless.hubp.de
+  - name: "\U0001F3F4‍☠️ ❓Other_2 | ⬇️ 1.7MB/s"
+    type: vless
+    server: 198.202.211.61
+    port: 2096
+    uuid: 12345678-1234-1234-1234-123456789123
+    tls: true
+    network: ws
+    ws-opts:
+      path: /snippets
+      headers:
+        Host: vless.hubp.de
+    client-fingerprint: chrome
+    servername: vless.hubp.de
+  - name: "\U0001F3F4‍☠️ ❓Other_1 | ⬇️ 5.1MB/s"
+    type: vless
+    server: 141.101.120.187
+    port: 2086
+    uuid: 29187857-4a1f-4d1e-88eb-0016771e0dbb
+    tls: false
+    network: ws
+    ws-opts:
+      path: /?BIA_TELEGRAM@AZARBAYJAB1_AZARBAYJAB1_AZARBAYJAB1_AZARBAYJAB1
+      headers:
+        Host: vless.hubp.de
+    servername: vless.hubp.de
+  - name: "\U0001F1FA\U0001F1F8 US_1 | ⬇️ 6.4MB/s"
+    type: vless
+    server: 172.66.213.38
+    port: 443
+    uuid: 8685c59b-a192-49e7-aedc-0019c576d766
+    tls: true
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: pls.v50m.eu.org
+      early-data-header-name: Sec-WebSocket-Protocol
+      max-early-data: 2560
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    servername: pls.v50m.eu.org
+  - name: "\U0001F1FA\U0001F1F8 US_6 | ⬇️ 1.6MB/s"
+    type: vless
+    server: ccccccccccc.zabc.net
+    port: 2087
+    uuid: 3e039451-63a2-492e-9ad7-c0d1de3586fb
+    tls: true
+    network: ws
+    ws-opts:
+      path: /api
+      headers:
+        Host: ccccccccccc.zabc.net
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    servername: ccccccccccc.zabc.net
+  - name: "\U0001F1F3\U0001F1F1 NL_6 | ⬇️ 4.8MB/s"
+    type: vless
+    server: ef87bb2b.meti-e9q.pages.dev
+    port: 443
+    uuid: 923509aa-bfb0-4758-a5a1-a6c2d0468169
+    tls: true
+    network: ws
+    ws-opts:
+      path: /ck2vlelfdajoybac
+      headers:
+        Host: ef87bb2b.meti-e9q.pages.dev
+      early-data-header-name: Sec-WebSocket-Protocol
+      max-early-data: 2560
+    alpn:
+      - http/1.1
+    client-fingerprint: randomized
+    servername: ef87bb2b.meti-e9q.pages.dev
+  - name: "\U0001F3F4‍☠️ 45.88.183.164"
+    type: vless
+    server: 45.88.183.164
+    port: 49355
+    uuid: ef246c6f-6e7d-4286-af33-5485544b0ba8
+    tls: false
+    network: tcp
+  - name: "\U0001F1ED\U0001F1F0 HK_10"
+    type: vmess
+    server: 131.186.63.89
+    port: 11655
+    cipher: auto
+    uuid: 4bf075f5-4d5e-4d39-f5ab-b32a86250f0e
+    alterId: 0
+    tls: true
+    skip-cert-verify: true
+    network: ws
+    ws-opts:
+      path: /aa
+      headers:
+        Host: hk.nbee.pp.ua
+    servername: hk.nbee.pp.ua
+  - name: "\U0001F1E7\U0001F1EC BG_1"
+    type: vless
+    server: 81.161.98.228
+    port: 1443
+    uuid: 00f02ab2-6f2d-449f-a089-d182a2fac59a
+    tls: true
+    network: ws
+    ws-opts:
+      path: /websocketpl
+      headers:
+        Host: cdn.filterai.ru
+    servername: cdn.filterai.ru
+  - name: "\U0001F1FA\U0001F1F8 US_4"
+    type: vless
+    server: 3.143.235.221
+    port: 32252
+    uuid: f0a44f8f-c01f-490c-a6eb-29106a2509a4
+    tls: true
+    network: grpc
+    grpc-opts:
+      grpc-service-name: www.bing.com
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    servername: 3.143.235.221
+  - name: "\U0001F1E8\U0001F1E6 CA_2"
+    type: vless
+    server: 81.19.140.202
+    port: 60552
+    udp: true
+    uuid: ad6b2d75-1973-4c0d-8a5f-739f22628ffd
+    tls: true
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: QLOalXjMmrryGjcV7-jMDyWD2E7I23r9A95nqaP0Pho
+      short-id: e62fec30f1a0167e
+    client-fingerprint: chrome
+    servername: yandex.ru
+  - name: "\U0001F1F7\U0001F1FA RU_2"
+    type: vless
+    server: 145.249.109.54
+    port: 10343
+    udp: true
+    uuid: 6f0d0074-c227-4370-84aa-4b198955398a
+    tls: true
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: 0D54zil8NeTzPPOBQgx1nXaITEE14UqeTJ4IUyvLvTk
+      short-id: cdbd76ca6912d8c9
+    client-fingerprint: chrome
+    servername: yandex.ru
+  - name: "\U0001F1FA\U0001F1F8 US_12"
+    type: vless
+    server: 154.31.113.124
+    port: 443
+    udp: true
+    uuid: b964cfbe-5f8a-47ae-9f14-4a6e36bfed2b
+    tls: true
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: vNWTKraW-w1e5fUKLJhjDpslQX7OFnRbavF2VHowNhk
+      short-id: cb37b04594
+    client-fingerprint: chrome
+    servername: tesla.com
+  - name: "\U0001F1EF\U0001F1F5 JP_3"
+    type: vless
+    server: 154.31.113.124
+    port: 443
+    udp: true
+    uuid: ac112cb4-5344-49c5-b0ad-a2062d7d95c8
+    tls: true
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: vNWTKraW-w1e5fUKLJhjDpslQX7OFnRbavF2VHowNhk
+      short-id: cb37b04594
+    client-fingerprint: chrome
+    servername: tesla.com
+  - name: "\U0001F1FA\U0001F1F8 US_15"
+    type: vless
+    server: www.speedtest.net
+    port: 80
+    uuid: e1f6bc5b-cbc2-49bb-8f26-1bf8bb85d18a
+    tls: false
+    network: ws
+    ws-opts:
+      path: >-
+        /@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy
+      headers:
+        Host: >-
+          websocket.network.www.speedtest.net.flutter.dev.russia.pyt.digitalcity5.xyz.
+    servername: >-
+      websocket.network.www.speedtest.net.flutter.dev.russia.pyt.digitalcity5.xyz.
+  - name: "\U0001F1FA\U0001F1F8 US_16"
+    type: vless
+    server: 172.66.156.81
+    port: 80
+    uuid: e1f6bc5b-cbc2-49bb-8f26-1bf8bb85d18a
+    tls: false
+    network: ws
+    ws-opts:
+      path: >-
+        /@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy
+      headers:
+        Host: >-
+          websocket.network.www.speedtest.net.flutter.dev.russia.pyt.digitalcity5.xyz.
+    servername: >-
+      websocket.network.www.speedtest.net.flutter.dev.russia.pyt.digitalcity5.xyz.
+  - name: "\U0001F1E8\U0001F1F3 TW_5"
+    type: vless
+    server: hinet2.gzcloud.shop
+    port: 20519
+    udp: true
+    uuid: 04793d5b-1b79-49fc-b5f9-2e8ce0e3ebc6
+    tls: true
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: fbABzUObM1ehY0C9V83p34p8ah9w2s4lDrdAiXdzGxI
+      short-id: 4b070735
+    client-fingerprint: edge
+    servername: buylite.music.apple.com
+  - name: "\U0001F1EF\U0001F1F5 KLC·日本|流媒体01"
+    type: vless
+    server: rb.kunlun01.com
+    port: 18000
+    udp: true
+    uuid: 2f1b82ea-7186-4655-88d3-b06478519fef
+    tls: true
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: hlRqquCI6AiCSbifwaNIlf_fVoHols95S2A1OG8xnVk
+    client-fingerprint: safari
+    servername: s0.awsstatic.com
+  - name: "\U0001F1EF\U0001F1F5 KLC·日本|流媒体02"
+    type: vless
+    server: rb.kunlun01.com
+    port: 18000
+    udp: true
+    uuid: 2f1b82ea-7186-4655-88d3-b06478519fef
+    tls: true
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: hlRqquCI6AiCSbifwaNIlf_fVoHols95S2A1OG8xnVk
+    client-fingerprint: edge
+    servername: s0.awsstatic.com
+  - name: "\U0001F1ED\U0001F1F0 KLC·香港|家宽03"
+    type: vless
+    server: xg.kunlun01.com
+    port: 18000
+    udp: true
+    uuid: 2f1b82ea-7186-4655-88d3-b06478519fef
+    tls: true
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: hlRqquCI6AiCSbifwaNIlf_fVoHols95S2A1OG8xnVk
+    client-fingerprint: edge
+    servername: s0.awsstatic.com
+  - name: "\U0001F1ED\U0001F1F0 KLC·香港|家宽04"
+    type: vless
+    server: xg.kunlun01.com
+    port: 18000
+    udp: true
+    uuid: 2f1b82ea-7186-4655-88d3-b06478519fef
+    tls: true
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: hlRqquCI6AiCSbifwaNIlf_fVoHols95S2A1OG8xnVk
+    client-fingerprint: firefox
+    servername: s0.awsstatic.com
+  - name: "\U0001F1F0\U0001F1F7 KLC·韩国|家宽03"
+    type: vless
+    server: hg.kunlun01.com
+    port: 18000
+    udp: true
+    uuid: 2f1b82ea-7186-4655-88d3-b06478519fef
+    tls: true
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: hlRqquCI6AiCSbifwaNIlf_fVoHols95S2A1OG8xnVk
+    client-fingerprint: safari
+    servername: s0.awsstatic.com
+  - name: "\U0001F1F0\U0001F1F7 KLC·韩国|家宽04"
+    type: vless
+    server: hg.kunlun01.com
+    port: 18000
+    udp: true
+    uuid: 2f1b82ea-7186-4655-88d3-b06478519fef
+    tls: true
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: hlRqquCI6AiCSbifwaNIlf_fVoHols95S2A1OG8xnVk
+    client-fingerprint: firefox
+    servername: s0.awsstatic.com
+  - name: "\U0001F1E8\U0001F1F3 KLC·台湾|家宽01"
+    type: vless
+    server: tw.kunlun01.com
+    port: 14090
+    udp: true
+    uuid: 2f1b82ea-7186-4655-88d3-b06478519fef
+    tls: true
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: hlRqquCI6AiCSbifwaNIlf_fVoHols95S2A1OG8xnVk
+    client-fingerprint: ios
+    servername: s0.awsstatic.com
+  - name: "\U0001F1E8\U0001F1F3 KLC·台湾|家宽02"
+    type: vless
+    server: tw.kunlun01.com
+    port: 14090
+    udp: true
+    uuid: 2f1b82ea-7186-4655-88d3-b06478519fef
+    tls: true
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: hlRqquCI6AiCSbifwaNIlf_fVoHols95S2A1OG8xnVk
+    client-fingerprint: firefox
+    servername: s0.awsstatic.com
+  - name: "\U0001F1F9\U0001F1ED KLC·泰国|02"
+    type: vless
+    server: tg.kunlun01.com
+    port: 18000
+    udp: true
+    uuid: 2f1b82ea-7186-4655-88d3-b06478519fef
+    tls: true
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: hlRqquCI6AiCSbifwaNIlf_fVoHols95S2A1OG8xnVk
+    client-fingerprint: firefox
+    servername: s0.awsstatic.com
+  - name: "\U0001F1F3\U0001F1F1 KLC·荷兰|02"
+    type: vless
+    server: hl.kunlun01.com
+    port: 18000
+    udp: true
+    uuid: 2f1b82ea-7186-4655-88d3-b06478519fef
+    tls: true
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: hlRqquCI6AiCSbifwaNIlf_fVoHols95S2A1OG8xnVk
+    client-fingerprint: ios
+    servername: s0.awsstatic.com
+  - name: "\U0001F1EF\U0001F1F5 日本"
+    type: vless
+    server: m32a.vip784.com
+    port: 33801
+    uuid: e148ba9b-7f4b-40d8-adc4-e1a2b8d2c0c1
+    tls: false
+    network: tcp
+    servername: varzesh3.ir
+  - name: "\U0001F1FA\U0001F1F8 美國_1"
+    type: ss
+    server: sl.fgmcx.top
+    port: 41047
+    password: 014e90df-a3ee-4654-a9f6-d118e02dd02a
+    cipher: chacha20-ietf-poly1305
+  - name: "\U0001F1FA\U0001F1F8 美國_2"
+    type: trojan
+    server: 206.206.77.237
+    port: 51469
+    udp: true
+    password: LxJCPOP40a
+    sni: cloudflare.com
+    skip-cert-verify: true
+    network: grpc
+  - name: "\U0001F1E8\U0001F1E6 加拿大_1"
+    type: vless
+    server: 81.19.140.202
+    port: 60552
+    udp: true
+    uuid: ad6b2d75-1973-4c0d-8a5f-739f22628ffd
+    tls: true
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: QLOalXjMmrryGjcV7-jMDyWD2E7I23r9A95nqaP0Pho
+      short-id: e62fec30f1a0167e
+    client-fingerprint: chrome
+    servername: yandex.ru
+  - name: "\U0001F1EE\U0001F1F7 伊朗"
+    type: vless
+    server: 213.176.16.74
+    port: 443
+    udp: true
+    uuid: d7fbe279896e40118c23d15fe537dddd
+    tls: true
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: XNL_xB1Spd09CQQQGnjeMPPK6_tPnFuYI_nLKk3EiWc
+      short-id: aabbccdd
+    client-fingerprint: chrome
+    servername: apple.com
+  - name: "\U0001F1F3\U0001F1F1 荷蘭"
+    type: vless
+    server: 46.17.103.204
+    port: 443
+    udp: true
+    uuid: f7312d02-d520-4e15-8266-fb2ec831ac66
+    tls: true
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: CRsbpFGd_TrUqw6knw03PGXOAPByyMIeNOar9ncY-2g
+      short-id: e849c8958a546357
+    client-fingerprint: chrome
+    servername: www.microsoft.com
+  - name: "\U0001F1E8\U0001F1E6 加拿大_2"
+    type: trojan
+    server: 209.200.246.53
+    port: 10785
+    udp: true
+    password: D3OJA7xY5U
+    sni: cloudflare.com
+    skip-cert-verify: true
+    network: grpc
+  - name: "\U0001F3F4‍☠️ 哈薩克斯坦_1"
+    type: vless
+    server: 178.236.16.98
+    port: 35728
+    udp: true
+    uuid: a00d89f6-ab7e-4e30-a5e5-54c701d62c93
+    tls: true
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: vhUFNoFcvtZAVMo8y5K5eU2V43m5q6yjmWIhp5RkFng
+      short-id: 69a2
+    client-fingerprint: chrome
+    servername: yahoo.com
+  - name: "\U0001F3F4‍☠️ 哈薩克斯坦_2"
+    type: vless
+    server: 151.236.93.102
+    port: 443
+    udp: true
+    uuid: 00f02ab2-6f2d-449f-a089-d182a2fac59a
+    tls: true
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: 4CH3o5zOMcFNMbnwXnkAg0FFepmsc0QzhahXkUzb1ik
+      short-id: d8c6b58bcbb0c323
+    client-fingerprint: chrome
+    servername: io.ozone.ru
+  - name: "\U0001F1ED\U0001F1F0 香港"
+    type: vless
+    server: 47.245.38.111
+    port: 443
+    udp: true
+    uuid: 86b414b6-966e-4f6d-ab16-32049ef732d3
+    tls: true
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: y167aJhpgWWjltY4UCir_uu8Mj__Hkc1W4etD0QXYH4
+      short-id: 860705e716cbe6ed
+    client-fingerprint: chrome
+    servername: www.autodesk.com
+  - name: "\U0001F1E9\U0001F1EA 德國_1"
+    type: vless
+    server: 194.61.31.126
+    port: 443
+    udp: true
+    uuid: 5f39f871-2fae-446e-99ad-719fa8be687c
+    tls: true
+    flow: xtls-rprx-vision
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 78e691d782c9b9b2cd3c5621
+    reality-opts:
+      public-key: L3UuY_lketYWBrW_naLct9-VFIAGwdtMplkubdHdEHQ
+      short-id: ce874361e8dfcd4e
+    client-fingerprint: safari
+    servername: www.microsoft.com
+  - name: "\U0001F1E7\U0001F1EC 保加利亞_1"
+    type: vless
+    server: 178.239.123.216
+    port: 24443
+    uuid: aa7f42cc-616f-4550-9a87-4b85bb409121
+    tls: true
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: vless3.datatestvless.click
+      early-data-header-name: Sec-WebSocket-Protocol
+      max-early-data: 2560
+    servername: vless3.datatestvless.click
+  - name: "\U0001F1FA\U0001F1F8 美國_3"
+    type: vless
+    server: 210.87.111.61
+    port: 39738
+    uuid: aa7f42cc-616f-4550-9a87-4b85bb409121
+    tls: true
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: vless3.datatestvless.click
+    servername: vless3.datatestvless.click
+  - name: "\U0001F1EB\U0001F1F7 法國"
+    type: vless
+    server: 210.87.111.61
+    port: 39738
+    uuid: aa7f42cc-616f-4550-9a87-4b85bb409121
+    tls: true
+    network: ws
+    ws-opts:
+      path: /
+    servername: vless3.datatestvless.click
+  - name: "\U0001F1E9\U0001F1EA 德國_2"
+    type: vless
+    server: 81.161.98.228
+    port: 1443
+    uuid: 00f02ab2-6f2d-449f-a089-d182a2fac59a
+    tls: true
+    network: ws
+    ws-opts:
+      path: /websocketpl
+      headers:
+        Host: cdn.filterai.ru
+    servername: cdn.filterai.ru
+  - name: "\U0001F1E9\U0001F1EA 德國_3"
+    type: vless
+    server: 81.161.98.228
+    port: 1443
+    uuid: 00f02ab2-6f2d-449f-a089-d182a2fac59a
+    tls: true
+    network: ws
+    ws-opts:
+      path: /websocketpl
+      headers:
+        Host: cdn.filterai.ru
+    servername: cdn.filterai.ru
+  - name: "\U0001F1E9\U0001F1EA 德國_4"
+    type: vless
+    server: 81.161.98.228
+    port: 1443
+    uuid: 00f02ab2-6f2d-449f-a089-d182a2fac59a
+    tls: true
+    network: ws
+    ws-opts:
+      path: /websocketpl
+    servername: cdn.filterai.ru
+  - name: "\U0001F1E9\U0001F1EA 德國_5"
+    type: vless
+    server: 81.161.98.228
+    port: 1443
+    uuid: 00f02ab2-6f2d-449f-a089-d182a2fac59a
+    tls: true
+    network: ws
+    ws-opts:
+      path: /websocketpl
+      headers:
+        Host: cdn.filterai.ru
+    servername: cdn.filterai.ru
+  - name: "\U0001F1E9\U0001F1EA 德國_6"
+    type: vless
+    server: 81.161.98.228
+    port: 1443
+    uuid: 00f02ab2-6f2d-449f-a089-d182a2fac59a
+    tls: true
+    network: ws
+    ws-opts:
+      path: /websocketpl
+      headers:
+        Host: cdn.filterai.ru
+    servername: cdn.filterai.ru
+  - name: "\U0001F1E9\U0001F1EA 德國_7"
+    type: vless
+    server: 81.161.98.228
+    port: 1443
+    uuid: 00f02ab2-6f2d-449f-a089-d182a2fac59a
+    tls: true
+    network: ws
+    ws-opts:
+      path: /websocketpl
+      headers:
+        Host: cdn.filterai.ru
+    servername: cdn.filterai.ru
+  - name: "\U0001F1E9\U0001F1EA 德國_8"
+    type: vless
+    server: 81.161.98.228
+    port: 1443
+    uuid: 00f02ab2-6f2d-449f-a089-d182a2fac59a
+    tls: true
+    network: ws
+    ws-opts:
+      path: /websocketpl
+      headers:
+        Host: cdn.filterai.ru
+    servername: cdn.filterai.ru
+  - name: "\U0001F1E9\U0001F1EA 德國_9"
+    type: vless
+    server: 81.161.98.228
+    port: 1443
+    uuid: 00f02ab2-6f2d-449f-a089-d182a2fac59a
+    tls: true
+    network: ws
+    ws-opts:
+      path: /websocketpl
+      headers:
+        Host: cdn.filterai.ru
+    servername: cdn.filterai.ru
+  - name: "\U0001F1E9\U0001F1EA 德國_10"
+    type: vless
+    server: 81.161.98.228
+    port: 1443
+    uuid: 00f02ab2-6f2d-449f-a089-d182a2fac59a
+    tls: true
+    network: ws
+    ws-opts:
+      path: /websocketpl
+      headers:
+        Host: cdn.filterai.ru
+    servername: cdn.filterai.ru
+  - name: "\U0001F1E9\U0001F1EA 德國_11"
+    type: vless
+    server: 81.161.98.228
+    port: 1443
+    uuid: 00f02ab2-6f2d-449f-a089-d182a2fac59a
+    tls: true
+    network: ws
+    ws-opts:
+      path: /websocketpl
+      headers:
+        Host: cdn.filterai.ru
+    servername: cdn.filterai.ru
+  - name: "\U0001F1E9\U0001F1EA 德國_12"
+    type: vless
+    server: 81.161.98.228
+    port: 1443
+    uuid: 00f02ab2-6f2d-449f-a089-d182a2fac59a
+    tls: true
+    network: ws
+    ws-opts:
+      path: /websocketpl
+      headers:
+        Host: cdn.filterai.ru
+    servername: cdn.filterai.ru
+  - name: "\U0001F1E9\U0001F1EA 德國_13"
+    type: trojan
+    server: usiys.southbyte.xyz
+    port: 5897
+    udp: true
+    password: fg20mtCFHy
+    skip-cert-verify: true
+    sni: usiys.southbyte.xyz
+  - name: "\U0001F1FA\U0001F1F8 美國_4"
+    type: vless
+    server: 210.87.111.61
+    port: 39738
+    uuid: aa7f42cc-616f-4550-9a87-4b85bb409121
+    tls: true
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: vless3.datatestvless.click
+      early-data-header-name: Sec-WebSocket-Protocol
+      max-early-data: 2560
+    servername: vless3.datatestvless.click
+  - name: "\U0001F1E7\U0001F1EC 保加利亞_2"
+    type: vless
+    server: 178.239.123.216
+    port: 24443
+    uuid: aa7f42cc-616f-4550-9a87-4b85bb409121
+    tls: true
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: vless3.datatestvless.click
+      early-data-header-name: Sec-WebSocket-Protocol
+      max-early-data: 2560
+    servername: vless3.datatestvless.click
+  - name: "\U0001F1E7\U0001F1EC 保加利亞_3"
+    type: vless
+    server: 178.239.123.216
+    port: 24443
+    uuid: aa7f42cc-616f-4550-9a87-4b85bb409121
+    tls: true
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: vless3.datatestvless.click
+      early-data-header-name: Sec-WebSocket-Protocol
+      max-early-data: 2560
+    servername: vless3.datatestvless.click
+  - name: "\U0001F1E9\U0001F1EA 德國_14"
+    type: vless
+    server: 81.161.98.228
+    port: 1443
+    uuid: 00f02ab2-6f2d-449f-a089-d182a2fac59a
+    tls: true
+    network: ws
+    ws-opts:
+      path: /websocketpl
+      headers:
+        Host: cdn.filterai.ru
+    servername: cdn.filterai.ru
+  - name: "\U0001F1E9\U0001F1EA 德國_15"
+    type: vless
+    server: 81.161.98.228
+    port: 1443
+    uuid: 00f02ab2-6f2d-449f-a089-d182a2fac59a
+    tls: true
+    network: ws
+    ws-opts:
+      path: /websocketpl
+      headers:
+        Host: cdn.filterai.ru
+    servername: cdn.filterai.ru
+  - name: "\U0001F1E9\U0001F1EA 德國_16"
+    type: vless
+    server: 81.161.98.228
+    port: 1443
+    uuid: 00f02ab2-6f2d-449f-a089-d182a2fac59a
+    tls: true
+    network: ws
+    ws-opts:
+      path: /websocketpl
+      headers:
+        Host: cdn.filterai.ru
+    servername: cdn.filterai.ru
+  - name: "\U0001F1E6\U0001F1FA 澳大利亚原生1-1C"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45062
+    cipher: auto
+    uuid: b023a27d-ed72-4cfd-a63b-d686214cf22d
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E8\U0001F1E6 加拿大1-1E"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45064
+    cipher: auto
+    uuid: 7682d150-9983-47ff-9cff-8d3905fcf493
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F0\U0001F1F7 韩国 专线NO1-1B"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45076
+    cipher: auto
+    uuid: d4ec09af-9cfb-4945-9edd-be5aa0f409b2
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F3\U0001F1F1 荷兰-V6|02 0.5x-1B"
+    type: vmess
+    server: naran2.616626.xyz
+    port: 22306
+    cipher: auto
+    uuid: ed8185fc-5b9f-40f9-b629-1bab51280c65
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EF\U0001F1F5 日本-V6|06-1C"
+    type: vmess
+    server: greenip3.668918.xyz
+    port: 22308
+    cipher: auto
+    uuid: 39ca6863-d9fc-4cb3-a906-ce2d2f099b3b
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F0\U0001F1F7 韩国 专线NO2-1A"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45075
+    cipher: auto
+    uuid: b006196b-2c8e-4601-8b72-3968aea78caf
+    alterId: 0
+    tls: false
+  - name: "\U0001F1FA\U0001F1F8 美国-纽约-001-1G"
+    type: vmess
+    server: 91.149.236.68
+    port: 22130
+    cipher: auto
+    uuid: 9e3c2cfe-55fc-48b1-b945-246e1791b5d4
+    alterId: 0
+    tls: false
+    network: ws
+    ws-opts:
+      path: /
+      headers: {}
+  - name: "\U0001F1E9\U0001F1EA 德国-V6|03 0.5x-1C"
+    type: vmess
+    server: netcp3.616626.xyz
+    port: 22307
+    cipher: auto
+    uuid: 39ca6863-d9fc-4cb3-a906-ce2d2f099b3b
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E8\U0001F1F3 台湾2-1A"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45077
+    cipher: auto
+    uuid: b006196b-2c8e-4601-8b72-3968aea78caf
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EF\U0001F1F5 日本-V6|05-1B"
+    type: vmess
+    server: greenip2.668918.xyz
+    port: 22307
+    cipher: auto
+    uuid: ed8185fc-5b9f-40f9-b629-1bab51280c65
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F3\U0001F1F1 荷兰-V6|03 0.5x-1A"
+    type: vmess
+    server: naran3.616626.xyz
+    port: 22308
+    cipher: auto
+    uuid: 0d24815b-7b64-40ca-b42b-b397a40d1561
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EF\U0001F1F5 日本NO.1-1B"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45056
+    cipher: auto
+    uuid: d4ec09af-9cfb-4945-9edd-be5aa0f409b2
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EF\U0001F1F5 日本NO.2-1C"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45057
+    cipher: auto
+    uuid: b023a27d-ed72-4cfd-a63b-d686214cf22d
+    alterId: 0
+    tls: false
+  - name: "\U0001F1FA\U0001F1F8 美国NO.1-1A"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45052
+    cipher: auto
+    uuid: b006196b-2c8e-4601-8b72-3968aea78caf
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E6\U0001F1FA 澳大利亚原生1-1D"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45062
+    cipher: auto
+    uuid: 2c608b8e-f3d8-4ef4-a8e0-c80c15112266
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E9\U0001F1EA 德国-V6|03 0.5x-1A"
+    type: vmess
+    server: netcp3.616626.xyz
+    port: 22307
+    cipher: auto
+    uuid: 0d24815b-7b64-40ca-b42b-b397a40d1561
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EC\U0001F1E7 英国1-1B"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45066
+    cipher: auto
+    uuid: d4ec09af-9cfb-4945-9edd-be5aa0f409b2
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E8\U0001F1F3 台湾2-1B"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45077
+    cipher: auto
+    uuid: d4ec09af-9cfb-4945-9edd-be5aa0f409b2
+    alterId: 0
+    tls: false
+  - name: "\U0001F1FA\U0001F1F8 美国NO.2-1B"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45053
+    cipher: auto
+    uuid: d4ec09af-9cfb-4945-9edd-be5aa0f409b2
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F3\U0001F1F1 荷兰-V6|04 0.5x-1A"
+    type: vmess
+    server: naran4.616626.xyz
+    port: 22310
+    cipher: auto
+    uuid: 0d24815b-7b64-40ca-b42b-b397a40d1561
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E6\U0001F1FA 澳大利亚原生2-1D"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45063
+    cipher: auto
+    uuid: 2c608b8e-f3d8-4ef4-a8e0-c80c15112266
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E8\U0001F1E6 加拿大2-1B"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45065
+    cipher: auto
+    uuid: d4ec09af-9cfb-4945-9edd-be5aa0f409b2
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E8\U0001F1F3 台湾2-1D"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45077
+    cipher: auto
+    uuid: 2c608b8e-f3d8-4ef4-a8e0-c80c15112266
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F3\U0001F1F1 荷兰-V6|03 0.5x-1B"
+    type: vmess
+    server: naran3.616626.xyz
+    port: 22308
+    cipher: auto
+    uuid: ed8185fc-5b9f-40f9-b629-1bab51280c65
+    alterId: 0
+    tls: false
+  - name: "\U0001F1ED\U0001F1F0 香港-V6|05 0.5x-1A"
+    type: vmess
+    server: nathk.91ai.de
+    port: 18002
+    cipher: auto
+    uuid: 0d24815b-7b64-40ca-b42b-b397a40d1561
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E9\U0001F1EA 德国-V6|02 0.5x-1C"
+    type: vmess
+    server: netcp2.616626.xyz
+    port: 22306
+    cipher: auto
+    uuid: 39ca6863-d9fc-4cb3-a906-ce2d2f099b3b
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E8\U0001F1E6 加拿大1-1D"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45064
+    cipher: auto
+    uuid: 2c608b8e-f3d8-4ef4-a8e0-c80c15112266
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F8\U0001F1EC 新加坡NO.1-1E"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45054
+    cipher: auto
+    uuid: 7682d150-9983-47ff-9cff-8d3905fcf493
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EF\U0001F1F5 日本-V6|07-1C"
+    type: vmess
+    server: vpsjp1.668918.xyz
+    port: 22306
+    cipher: auto
+    uuid: 39ca6863-d9fc-4cb3-a906-ce2d2f099b3b
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EB\U0001F1F7 法国2-1E"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45071
+    cipher: auto
+    uuid: 7682d150-9983-47ff-9cff-8d3905fcf493
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E8\U0001F1E6 加拿大1-1C"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45064
+    cipher: auto
+    uuid: b023a27d-ed72-4cfd-a63b-d686214cf22d
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F0\U0001F1F7 韩国 专线NO1-1A"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45076
+    cipher: auto
+    uuid: b006196b-2c8e-4601-8b72-3968aea78caf
+    alterId: 0
+    tls: false
+  - name: "\U0001F1FA\U0001F1F8 美国-V6|01 2-1C"
+    type: vmess
+    server: crun6.668918.xyz
+    port: 22308
+    cipher: auto
+    uuid: 39ca6863-d9fc-4cb3-a906-ce2d2f099b3b
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F8\U0001F1EC 新加坡NO.1-1A"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45054
+    cipher: auto
+    uuid: b006196b-2c8e-4601-8b72-3968aea78caf
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EC\U0001F1E7 英国2-1E"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45067
+    cipher: auto
+    uuid: 7682d150-9983-47ff-9cff-8d3905fcf493
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F3\U0001F1F1 荷兰-V6|01 0.5x-1C"
+    type: vmess
+    server: naran1.616626.xyz
+    port: 22305
+    cipher: auto
+    uuid: 39ca6863-d9fc-4cb3-a906-ce2d2f099b3b
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EF\U0001F1F5 日本-V6|06-1A"
+    type: vmess
+    server: greenip3.668918.xyz
+    port: 22308
+    cipher: auto
+    uuid: 0d24815b-7b64-40ca-b42b-b397a40d1561
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E8\U0001F1E6 加拿大1-1B"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45064
+    cipher: auto
+    uuid: d4ec09af-9cfb-4945-9edd-be5aa0f409b2
+    alterId: 0
+    tls: false
+  - name: "\U0001F1ED\U0001F1F0 香港NO.2-1E"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45051
+    cipher: auto
+    uuid: 7682d150-9983-47ff-9cff-8d3905fcf493
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F0\U0001F1F7 韩国 专线NO2-1E"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45075
+    cipher: auto
+    uuid: 7682d150-9983-47ff-9cff-8d3905fcf493
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E6\U0001F1FA 澳大利亚原生2-1C"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45063
+    cipher: auto
+    uuid: b023a27d-ed72-4cfd-a63b-d686214cf22d
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E8\U0001F1F3 台湾1-1B"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45078
+    cipher: auto
+    uuid: d4ec09af-9cfb-4945-9edd-be5aa0f409b2
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EE\U0001F1F3 印度1-1A"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45074
+    cipher: auto
+    uuid: b006196b-2c8e-4601-8b72-3968aea78caf
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EC\U0001F1E7 英国2-1D"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45067
+    cipher: auto
+    uuid: 2c608b8e-f3d8-4ef4-a8e0-c80c15112266
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E9\U0001F1EA 德国-V6|01 0.5x-1A"
+    type: vmess
+    server: netcp1.616626.xyz
+    port: 22305
+    cipher: auto
+    uuid: 0d24815b-7b64-40ca-b42b-b397a40d1561
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E9\U0001F1EA 德国-V6|01 0.5x-1C"
+    type: vmess
+    server: netcp1.616626.xyz
+    port: 22305
+    cipher: auto
+    uuid: 39ca6863-d9fc-4cb3-a906-ce2d2f099b3b
+    alterId: 0
+    tls: false
+  - name: "\U0001F1FA\U0001F1F8 美国-纽约-001-1D"
+    type: vmess
+    server: 91.149.236.68
+    port: 22130
+    cipher: auto
+    uuid: 3f32731c-bed0-41a7-a13e-64226cf72d06
+    alterId: 0
+    tls: false
+    network: ws
+    ws-opts:
+      path: /
+      headers: {}
+  - name: "\U0001F1ED\U0001F1F0 香港NO.2-1D"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45051
+    cipher: auto
+    uuid: 2c608b8e-f3d8-4ef4-a8e0-c80c15112266
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EB\U0001F1F7 法国1-1A"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45072
+    cipher: auto
+    uuid: b006196b-2c8e-4601-8b72-3968aea78caf
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EF\U0001F1F5 JP-IDC-NODE1-1B"
+    type: vmess
+    server: 146.56.132.194
+    port: 30003
+    cipher: auto
+    uuid: cb79c946-1e03-4b23-9339-35818ee73c8c
+    alterId: 0
+    tls: true
+    network: ws
+    ws-opts:
+      path: /ips30003
+      headers: {}
+  - name: "\U0001F1F8\U0001F1EC 新加坡NO.2-1B"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45055
+    cipher: auto
+    uuid: d4ec09af-9cfb-4945-9edd-be5aa0f409b2
+    alterId: 0
+    tls: false
+  - name: "\U0001F1FA\U0001F1F8 美国-V6|01 2-1B"
+    type: vmess
+    server: crun6.668918.xyz
+    port: 22308
+    cipher: auto
+    uuid: ed8185fc-5b9f-40f9-b629-1bab51280c65
+    alterId: 0
+    tls: false
+  - name: "\U0001F1FA\U0001F1F8 美国NO.2-1E"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45053
+    cipher: auto
+    uuid: 7682d150-9983-47ff-9cff-8d3905fcf493
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EE\U0001F1F3 印度1-1D"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45074
+    cipher: auto
+    uuid: 2c608b8e-f3d8-4ef4-a8e0-c80c15112266
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F0\U0001F1F7 韩国 专线NO1-1C"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45076
+    cipher: auto
+    uuid: b023a27d-ed72-4cfd-a63b-d686214cf22d
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EE\U0001F1F3 印度2-1C"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45073
+    cipher: auto
+    uuid: b023a27d-ed72-4cfd-a63b-d686214cf22d
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F0\U0001F1F7 韩国 专线NO2-1B"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45075
+    cipher: auto
+    uuid: d4ec09af-9cfb-4945-9edd-be5aa0f409b2
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EF\U0001F1F5 日本-V6|02-1B"
+    type: vmess
+    server: greenchais2.668918.xyz
+    port: 22307
+    cipher: auto
+    uuid: ed8185fc-5b9f-40f9-b629-1bab51280c65
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EE\U0001F1F3 印度1-1E"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45074
+    cipher: auto
+    uuid: 7682d150-9983-47ff-9cff-8d3905fcf493
+    alterId: 0
+    tls: false
+  - name: "\U0001F1ED\U0001F1F0 香港-V6|05 0.5x-1C"
+    type: vmess
+    server: nathk.91ai.de
+    port: 18002
+    cipher: auto
+    uuid: 39ca6863-d9fc-4cb3-a906-ce2d2f099b3b
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F3\U0001F1F1 荷兰-V6|03 0.5x-1C"
+    type: vmess
+    server: naran3.616626.xyz
+    port: 22308
+    cipher: auto
+    uuid: 39ca6863-d9fc-4cb3-a906-ce2d2f099b3b
+    alterId: 0
+    tls: false
+  - name: "\U0001F1ED\U0001F1F0 香港-V6|06-1A"
+    type: vmess
+    server: greenhk0.616626.xyz
+    port: 10505
+    cipher: auto
+    uuid: 0d24815b-7b64-40ca-b42b-b397a40d1561
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EF\U0001F1F5 日本NO.2-1E"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45057
+    cipher: auto
+    uuid: 7682d150-9983-47ff-9cff-8d3905fcf493
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EC\U0001F1E7 英国1-1D"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45066
+    cipher: auto
+    uuid: 2c608b8e-f3d8-4ef4-a8e0-c80c15112266
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F3\U0001F1F1 荷兰-V6|04 0.5x-1C"
+    type: vmess
+    server: naran4.616626.xyz
+    port: 22310
+    cipher: auto
+    uuid: 39ca6863-d9fc-4cb3-a906-ce2d2f099b3b
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F8\U0001F1EC 新加坡NO.2-1A"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45055
+    cipher: auto
+    uuid: b006196b-2c8e-4601-8b72-3968aea78caf
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EF\U0001F1F5 日本-V6|02-1A"
+    type: vmess
+    server: greenchais2.668918.xyz
+    port: 22307
+    cipher: auto
+    uuid: 0d24815b-7b64-40ca-b42b-b397a40d1561
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EF\U0001F1F5 日本NO.1-1C"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45056
+    cipher: auto
+    uuid: b023a27d-ed72-4cfd-a63b-d686214cf22d
+    alterId: 0
+    tls: false
+  - name: "\U0001F1FA\U0001F1F8 美国-纽约-001-1A"
+    type: vmess
+    server: 91.149.236.68
+    port: 22130
+    cipher: auto
+    uuid: f44a13c5-481a-45d0-bf9e-363cb827911e
+    alterId: 0
+    tls: false
+    network: ws
+    ws-opts:
+      path: /
+      headers: {}
+  - name: "\U0001F1FA\U0001F1F8 美国-V6|01 2-1A"
+    type: vmess
+    server: crun6.668918.xyz
+    port: 22308
+    cipher: auto
+    uuid: 0d24815b-7b64-40ca-b42b-b397a40d1561
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EB\U0001F1F7 法国2-1A"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45071
+    cipher: auto
+    uuid: b006196b-2c8e-4601-8b72-3968aea78caf
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E6\U0001F1FA 澳大利亚原生2-1B"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45063
+    cipher: auto
+    uuid: d4ec09af-9cfb-4945-9edd-be5aa0f409b2
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E9\U0001F1EA 德国-V6|02 0.5x-1A"
+    type: vmess
+    server: netcp2.616626.xyz
+    port: 22306
+    cipher: auto
+    uuid: 0d24815b-7b64-40ca-b42b-b397a40d1561
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EE\U0001F1F3 印度1-1B"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45074
+    cipher: auto
+    uuid: d4ec09af-9cfb-4945-9edd-be5aa0f409b2
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F3\U0001F1F1 荷兰-V6|01 0.5x-1B"
+    type: vmess
+    server: naran1.616626.xyz
+    port: 22305
+    cipher: auto
+    uuid: ed8185fc-5b9f-40f9-b629-1bab51280c65
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F8\U0001F1EC 新加坡NO.1-1B"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45054
+    cipher: auto
+    uuid: d4ec09af-9cfb-4945-9edd-be5aa0f409b2
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EB\U0001F1F7 法国2-1B"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45071
+    cipher: auto
+    uuid: d4ec09af-9cfb-4945-9edd-be5aa0f409b2
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E6\U0001F1FA 澳大利亚原生1-1E"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45062
+    cipher: auto
+    uuid: 7682d150-9983-47ff-9cff-8d3905fcf493
+    alterId: 0
+    tls: false
+  - name: "\U0001F1ED\U0001F1F0 香港-V6|06-1B"
+    type: vmess
+    server: greenhk0.616626.xyz
+    port: 10505
+    cipher: auto
+    uuid: ed8185fc-5b9f-40f9-b629-1bab51280c65
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F8\U0001F1EC 新加坡NO.2-1E"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45055
+    cipher: auto
+    uuid: 7682d150-9983-47ff-9cff-8d3905fcf493
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F8\U0001F1EC 新加坡NO.1-1C"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45054
+    cipher: auto
+    uuid: b023a27d-ed72-4cfd-a63b-d686214cf22d
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E8\U0001F1E6 加拿大2-1E"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45065
+    cipher: auto
+    uuid: 7682d150-9983-47ff-9cff-8d3905fcf493
+    alterId: 0
+    tls: false
+  - name: "\U0001F1FA\U0001F1F8 美国NO.2-1D"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45053
+    cipher: auto
+    uuid: 2c608b8e-f3d8-4ef4-a8e0-c80c15112266
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F8\U0001F1EC 新加坡NO.2-1D"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45055
+    cipher: auto
+    uuid: 2c608b8e-f3d8-4ef4-a8e0-c80c15112266
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E8\U0001F1E6 加拿大2-1C"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45065
+    cipher: auto
+    uuid: b023a27d-ed72-4cfd-a63b-d686214cf22d
+    alterId: 0
+    tls: false
+  - name: "\U0001F1FA\U0001F1F8 美国NO.1-1D"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45052
+    cipher: auto
+    uuid: 2c608b8e-f3d8-4ef4-a8e0-c80c15112266
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EB\U0001F1F7 法国2-1C"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45071
+    cipher: auto
+    uuid: b023a27d-ed72-4cfd-a63b-d686214cf22d
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E8\U0001F1E6 加拿大2-1D"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45065
+    cipher: auto
+    uuid: 2c608b8e-f3d8-4ef4-a8e0-c80c15112266
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EF\U0001F1F5 日本-V6|04-1B"
+    type: vmess
+    server: greenip1.668918.xyz
+    port: 22306
+    cipher: auto
+    uuid: ed8185fc-5b9f-40f9-b629-1bab51280c65
+    alterId: 0
+    tls: false
+  - name: "\U0001F1FA\U0001F1F8 美国NO.1-1B"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45052
+    cipher: auto
+    uuid: d4ec09af-9cfb-4945-9edd-be5aa0f409b2
+    alterId: 0
+    tls: false
+  - name: "\U0001F1FA\U0001F1F8 美国-纽约-001-1B"
+    type: vmess
+    server: 91.149.236.68
+    port: 22130
+    cipher: auto
+    uuid: 8a7f285a-04d7-4124-879b-92b2d6c8a4c5
+    alterId: 0
+    tls: false
+    network: ws
+    ws-opts:
+      path: /
+      headers: {}
+  - name: "\U0001F1E8\U0001F1F3 台湾1-1E"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45078
+    cipher: auto
+    uuid: 7682d150-9983-47ff-9cff-8d3905fcf493
+    alterId: 0
+    tls: false
+  - name: "\U0001F1ED\U0001F1F0 香港NO.2-1B"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45051
+    cipher: auto
+    uuid: d4ec09af-9cfb-4945-9edd-be5aa0f409b2
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EE\U0001F1F3 印度2-1A"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45073
+    cipher: auto
+    uuid: b006196b-2c8e-4601-8b72-3968aea78caf
+    alterId: 0
+    tls: false
+  - name: "\U0001F1ED\U0001F1F0 香港NO.2-1A"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45051
+    cipher: auto
+    uuid: b006196b-2c8e-4601-8b72-3968aea78caf
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EB\U0001F1F7 法国1-1C"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45072
+    cipher: auto
+    uuid: b023a27d-ed72-4cfd-a63b-d686214cf22d
+    alterId: 0
+    tls: false
+  - name: "\U0001F1ED\U0001F1F0 香港-V6|07-1A"
+    type: vmess
+    server: greenhk1.616626.xyz
+    port: 10506
+    cipher: auto
+    uuid: 0d24815b-7b64-40ca-b42b-b397a40d1561
+    alterId: 0
+    tls: false
+  - name: "\U0001F1FA\U0001F1F8 美国NO.2-1C"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45053
+    cipher: auto
+    uuid: b023a27d-ed72-4cfd-a63b-d686214cf22d
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E8\U0001F1F3 台湾2-1C"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45077
+    cipher: auto
+    uuid: b023a27d-ed72-4cfd-a63b-d686214cf22d
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EF\U0001F1F5 日本-V6|04-1C"
+    type: vmess
+    server: greenip1.668918.xyz
+    port: 22306
+    cipher: auto
+    uuid: 39ca6863-d9fc-4cb3-a906-ce2d2f099b3b
+    alterId: 0
+    tls: false
+  - name: "\U0001F1FA\U0001F1F8 美国NO.1-1C"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45052
+    cipher: auto
+    uuid: b023a27d-ed72-4cfd-a63b-d686214cf22d
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EF\U0001F1F5 日本NO.1-1D"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45056
+    cipher: auto
+    uuid: 2c608b8e-f3d8-4ef4-a8e0-c80c15112266
+    alterId: 0
+    tls: false
+  - name: "\U0001F1FA\U0001F1F8 美国NO.2-1A"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45053
+    cipher: auto
+    uuid: b006196b-2c8e-4601-8b72-3968aea78caf
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EF\U0001F1F5 日本-V6|05-1C"
+    type: vmess
+    server: greenip2.668918.xyz
+    port: 22307
+    cipher: auto
+    uuid: 39ca6863-d9fc-4cb3-a906-ce2d2f099b3b
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E9\U0001F1EA 德国-V6|02 0.5x-1B"
+    type: vmess
+    server: netcp2.616626.xyz
+    port: 22306
+    cipher: auto
+    uuid: ed8185fc-5b9f-40f9-b629-1bab51280c65
+    alterId: 0
+    tls: false
+  - name: "\U0001F1ED\U0001F1F0 香港-V6|08-1C"
+    type: vmess
+    server: greenhk2.616626.xyz
+    port: 10507
+    cipher: auto
+    uuid: 39ca6863-d9fc-4cb3-a906-ce2d2f099b3b
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E9\U0001F1EA 德国-V6|01 0.5x-1B"
+    type: vmess
+    server: netcp1.616626.xyz
+    port: 22305
+    cipher: auto
+    uuid: ed8185fc-5b9f-40f9-b629-1bab51280c65
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EF\U0001F1F5 日本-V6|02-1C"
+    type: vmess
+    server: greenchais2.668918.xyz
+    port: 22307
+    cipher: auto
+    uuid: 39ca6863-d9fc-4cb3-a906-ce2d2f099b3b
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E8\U0001F1F3 台湾1-1C"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45078
+    cipher: auto
+    uuid: b023a27d-ed72-4cfd-a63b-d686214cf22d
+    alterId: 0
+    tls: false
+  - name: "\U0001F1FA\U0001F1F8 美国-纽约-001-1F"
+    type: vmess
+    server: 91.149.236.68
+    port: 22130
+    cipher: auto
+    uuid: c5939c91-4055-4366-9228-bf67503a626a
+    alterId: 0
+    tls: false
+    network: ws
+    ws-opts:
+      path: /
+      headers: {}
+  - name: "\U0001F1EF\U0001F1F5 JP-IDC-NODE1-1C"
+    type: vmess
+    server: 146.56.132.194
+    port: 30003
+    cipher: auto
+    uuid: 1a291921-c7c7-42e9-9a9e-1a298fc5d8c4
+    alterId: 0
+    tls: true
+    network: ws
+    ws-opts:
+      path: /ips30003
+      headers: {}
+  - name: "\U0001F1EE\U0001F1F3 印度2-1E"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45073
+    cipher: auto
+    uuid: 7682d150-9983-47ff-9cff-8d3905fcf493
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EF\U0001F1F5 JP-IDC-NODE1-1A"
+    type: vmess
+    server: 146.56.132.194
+    port: 30003
+    cipher: auto
+    uuid: b750780a-5ad4-4918-91a5-19a6d494ba1f
+    alterId: 0
+    tls: true
+    network: ws
+    ws-opts:
+      path: /ips30003
+      headers: {}
+  - name: "\U0001F1FA\U0001F1F8 美国NO.1-1E"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45052
+    cipher: auto
+    uuid: 7682d150-9983-47ff-9cff-8d3905fcf493
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EF\U0001F1F5 日本NO.1-1A"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45056
+    cipher: auto
+    uuid: b006196b-2c8e-4601-8b72-3968aea78caf
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F3\U0001F1F1 荷兰-V6|02 0.5x-1C"
+    type: vmess
+    server: naran2.616626.xyz
+    port: 22306
+    cipher: auto
+    uuid: 39ca6863-d9fc-4cb3-a906-ce2d2f099b3b
+    alterId: 0
+    tls: false
+  - name: "\U0001F1ED\U0001F1F0 香港-V6|08-1A"
+    type: vmess
+    server: greenhk2.616626.xyz
+    port: 10507
+    cipher: auto
+    uuid: 0d24815b-7b64-40ca-b42b-b397a40d1561
+    alterId: 0
+    tls: false
+  - name: "\U0001F1ED\U0001F1F0 香港-V6|05 0.5x-1B"
+    type: vmess
+    server: nathk.91ai.de
+    port: 18002
+    cipher: auto
+    uuid: ed8185fc-5b9f-40f9-b629-1bab51280c65
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E8\U0001F1F3 台湾1-1D"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45078
+    cipher: auto
+    uuid: 2c608b8e-f3d8-4ef4-a8e0-c80c15112266
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EF\U0001F1F5 日本NO.2-1D"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45057
+    cipher: auto
+    uuid: 2c608b8e-f3d8-4ef4-a8e0-c80c15112266
+    alterId: 0
+    tls: false
+  - name: "\U0001F1ED\U0001F1F0 香港-V6|08-1B"
+    type: vmess
+    server: greenhk2.616626.xyz
+    port: 10507
+    cipher: auto
+    uuid: ed8185fc-5b9f-40f9-b629-1bab51280c65
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E8\U0001F1F3 台湾2-1E"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45077
+    cipher: auto
+    uuid: 7682d150-9983-47ff-9cff-8d3905fcf493
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EB\U0001F1F7 法国1-1E"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45072
+    cipher: auto
+    uuid: 7682d150-9983-47ff-9cff-8d3905fcf493
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F3\U0001F1F1 荷兰-V6|02 0.5x-1A"
+    type: vmess
+    server: naran2.616626.xyz
+    port: 22306
+    cipher: auto
+    uuid: 0d24815b-7b64-40ca-b42b-b397a40d1561
+    alterId: 0
+    tls: false
+  - name: "\U0001F1ED\U0001F1F0 香港-V6|07-1C"
+    type: vmess
+    server: greenhk1.616626.xyz
+    port: 10506
+    cipher: auto
+    uuid: 39ca6863-d9fc-4cb3-a906-ce2d2f099b3b
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EF\U0001F1F5 日本-V6|05-1A"
+    type: vmess
+    server: greenip2.668918.xyz
+    port: 22307
+    cipher: auto
+    uuid: 0d24815b-7b64-40ca-b42b-b397a40d1561
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EC\U0001F1E7 英国2-1C"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45067
+    cipher: auto
+    uuid: b023a27d-ed72-4cfd-a63b-d686214cf22d
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EC\U0001F1E7 英国1-1E"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45066
+    cipher: auto
+    uuid: 7682d150-9983-47ff-9cff-8d3905fcf493
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E6\U0001F1FA 澳大利亚原生1-1B"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45062
+    cipher: auto
+    uuid: d4ec09af-9cfb-4945-9edd-be5aa0f409b2
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EF\U0001F1F5 日本NO.1-1E"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45056
+    cipher: auto
+    uuid: 7682d150-9983-47ff-9cff-8d3905fcf493
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EB\U0001F1F7 法国1-1B"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45072
+    cipher: auto
+    uuid: d4ec09af-9cfb-4945-9edd-be5aa0f409b2
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EB\U0001F1F7 法国1-1D"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45072
+    cipher: auto
+    uuid: 2c608b8e-f3d8-4ef4-a8e0-c80c15112266
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EB\U0001F1F7 法国2-1D"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45071
+    cipher: auto
+    uuid: 2c608b8e-f3d8-4ef4-a8e0-c80c15112266
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F8\U0001F1EC 新加坡NO.1-1D"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45054
+    cipher: auto
+    uuid: 2c608b8e-f3d8-4ef4-a8e0-c80c15112266
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EC\U0001F1E7 英国1-1C"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45066
+    cipher: auto
+    uuid: b023a27d-ed72-4cfd-a63b-d686214cf22d
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F3\U0001F1F1 荷兰-V6|04 0.5x-1B"
+    type: vmess
+    server: naran4.616626.xyz
+    port: 22310
+    cipher: auto
+    uuid: ed8185fc-5b9f-40f9-b629-1bab51280c65
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E9\U0001F1EA 德国-V6|03 0.5x-1B"
+    type: vmess
+    server: netcp3.616626.xyz
+    port: 22307
+    cipher: auto
+    uuid: ed8185fc-5b9f-40f9-b629-1bab51280c65
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EE\U0001F1F3 印度2-1D"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45073
+    cipher: auto
+    uuid: 2c608b8e-f3d8-4ef4-a8e0-c80c15112266
+    alterId: 0
+    tls: false
+  - name: "\U0001F1ED\U0001F1F0 香港-V6|07-1B"
+    type: vmess
+    server: greenhk1.616626.xyz
+    port: 10506
+    cipher: auto
+    uuid: ed8185fc-5b9f-40f9-b629-1bab51280c65
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F0\U0001F1F7 韩国 专线NO2-1C"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45075
+    cipher: auto
+    uuid: b023a27d-ed72-4cfd-a63b-d686214cf22d
+    alterId: 0
+    tls: false
+  - name: "\U0001F1FA\U0001F1F8 美国-纽约-001-1E"
+    type: vmess
+    server: 91.149.236.68
+    port: 22130
+    cipher: auto
+    uuid: 4f86748a-d3cc-4ccf-aac3-81320d04548b
+    alterId: 0
+    tls: false
+    network: ws
+    ws-opts:
+      path: /
+      headers: {}
+  - name: "\U0001F1EC\U0001F1E7 英国2-1A"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45067
+    cipher: auto
+    uuid: b006196b-2c8e-4601-8b72-3968aea78caf
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F3\U0001F1F1 荷兰-V6|01 0.5x-1A"
+    type: vmess
+    server: naran1.616626.xyz
+    port: 22305
+    cipher: auto
+    uuid: 0d24815b-7b64-40ca-b42b-b397a40d1561
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EF\U0001F1F5 日本-V6|07-1B"
+    type: vmess
+    server: vpsjp1.668918.xyz
+    port: 22306
+    cipher: auto
+    uuid: ed8185fc-5b9f-40f9-b629-1bab51280c65
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F8\U0001F1EC 新加坡NO.2-1C"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45055
+    cipher: auto
+    uuid: b023a27d-ed72-4cfd-a63b-d686214cf22d
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E8\U0001F1E6 加拿大2-1A"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45065
+    cipher: auto
+    uuid: b006196b-2c8e-4601-8b72-3968aea78caf
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EE\U0001F1F3 印度1-1C"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45074
+    cipher: auto
+    uuid: b023a27d-ed72-4cfd-a63b-d686214cf22d
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E6\U0001F1FA 澳大利亚原生2-1E"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45063
+    cipher: auto
+    uuid: 7682d150-9983-47ff-9cff-8d3905fcf493
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E8\U0001F1E6 加拿大1-1A"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45064
+    cipher: auto
+    uuid: b006196b-2c8e-4601-8b72-3968aea78caf
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EC\U0001F1E7 英国2-1B"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45067
+    cipher: auto
+    uuid: d4ec09af-9cfb-4945-9edd-be5aa0f409b2
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EC\U0001F1E7 英国1-1A"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45066
+    cipher: auto
+    uuid: b006196b-2c8e-4601-8b72-3968aea78caf
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EF\U0001F1F5 日本NO.2-1B"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45057
+    cipher: auto
+    uuid: d4ec09af-9cfb-4945-9edd-be5aa0f409b2
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F0\U0001F1F7 韩国 专线NO1-1D"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45076
+    cipher: auto
+    uuid: 2c608b8e-f3d8-4ef4-a8e0-c80c15112266
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F0\U0001F1F7 韩国 专线NO1-1E"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45076
+    cipher: auto
+    uuid: 7682d150-9983-47ff-9cff-8d3905fcf493
+    alterId: 0
+    tls: false
+  - name: "\U0001F1ED\U0001F1F0 香港-V6|06-1C"
+    type: vmess
+    server: greenhk0.616626.xyz
+    port: 10505
+    cipher: auto
+    uuid: 39ca6863-d9fc-4cb3-a906-ce2d2f099b3b
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E8\U0001F1F3 台湾1-1A"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45078
+    cipher: auto
+    uuid: b006196b-2c8e-4601-8b72-3968aea78caf
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EF\U0001F1F5 日本-V6|07-1A"
+    type: vmess
+    server: vpsjp1.668918.xyz
+    port: 22306
+    cipher: auto
+    uuid: 0d24815b-7b64-40ca-b42b-b397a40d1561
+    alterId: 0
+    tls: false
+  - name: "\U0001F1ED\U0001F1F0 香港NO.2-1C"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45051
+    cipher: auto
+    uuid: b023a27d-ed72-4cfd-a63b-d686214cf22d
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E6\U0001F1FA 澳大利亚原生1-1A"
+    type: vmess
+    server: haa.dashuai.cyou
+    port: 45062
+    cipher: auto
+    uuid: b006196b-2c8e-4601-8b72-3968aea78caf
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EF\U0001F1F5 日本-V6|04-1A"
+    type: vmess
+    server: greenip1.668918.xyz
+    port: 22306
+    cipher: auto
+    uuid: 0d24815b-7b64-40ca-b42b-b397a40d1561
+    alterId: 0
+    tls: false
+  - name: "\U0001F1E6\U0001F1FA 澳大利亚原生2-1A"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45063
+    cipher: auto
+    uuid: b006196b-2c8e-4601-8b72-3968aea78caf
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EE\U0001F1F3 印度2-1B"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45073
+    cipher: auto
+    uuid: d4ec09af-9cfb-4945-9edd-be5aa0f409b2
+    alterId: 0
+    tls: false
+  - name: "\U0001F1EF\U0001F1F5 日本-V6|06-1B"
+    type: vmess
+    server: greenip3.668918.xyz
+    port: 22308
+    cipher: auto
+    uuid: ed8185fc-5b9f-40f9-b629-1bab51280c65
+    alterId: 0
+    tls: false
+  - name: "\U0001F1FA\U0001F1F8 美国-纽约-001-1C"
+    type: vmess
+    server: 91.149.236.68
+    port: 22130
+    cipher: auto
+    uuid: bf8e421d-a3f7-45c6-a172-555f1f7efa01
+    alterId: 0
+    tls: false
+    network: ws
+    ws-opts:
+      path: /
+      headers: {}
+  - name: "\U0001F1EF\U0001F1F5 日本NO.2-1A"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45057
+    cipher: auto
+    uuid: b006196b-2c8e-4601-8b72-3968aea78caf
+    alterId: 0
+    tls: false
+  - name: "\U0001F1F0\U0001F1F7 韩国 专线NO2-1D"
+    type: vmess
+    server: xdd.dashuai.cyou
+    port: 45075
+    cipher: auto
+    uuid: 2c608b8e-f3d8-4ef4-a8e0-c80c15112266
+    alterId: 0
+    tls: false
+  - skip-cert-verify: true
+    sni: douyin.com
+    type: trojan
+    password: e735d5a4-c4f9-46fc-97e8-39a4024a5b8b
+    server: baigou1.kkieo555.cn
+    port: 21863
+    name: "\U0001F1ED\U0001F1F0 香港高速1"
+    tfo: false
+    fast-open: false
+  - skip-cert-verify: true
+    sni: douyin.com
+    type: trojan
+    password: e735d5a4-c4f9-46fc-97e8-39a4024a5b8b
+    server: baigou1.kkieo555.cn
+    port: 21869
+    name: "\U0001F1EF\U0001F1F5 日本四 isp 解锁openai"
+    tfo: false
+    fast-open: false
+  - type: vless
+    name: "\U0001F3F4‍☠️ \U0001F310|UN|@wxgqlfx|17"
+    server: jfan.tencentapp.cn
+    port: 443
+    uuid: bcd505e1-855f-413a-a2fa-c159f92dbe15
+    tls: true
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      headers:
+        Host: jjf-4q6.pages.dev
+      path: /
+    encryption: none
+    tfo: false
+    fast-open: false
+    servername: jjf-4q6.pages.dev
+  - sni: 97.yuanul.com
+    type: trojan
+    password: 43e02714-3a58-4fa5-8441-5c8f2cc583b5
+    server: tr.node1link.xyz
+    port: 23012
+    name: "\U0001F1EA\U0001F1F8 西班牙 | ESP"
+    tfo: false
+    fast-open: false
+  - type: vless
+    name: "\U0001F3F4‍☠️ \U0001F310|UN|@wxgqlfx|31"
+    server: 1760516058.tencentapp.cn
+    port: 443
+    uuid: 6911bb2c-a220-45a6-94fb-1ea8d9a1e94e
+    tls: true
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      headers:
+        Host: stall3.sni2026.netlib.re
+      path: '/proxyip=tw.soso.edu.kg:43'
+    encryption: none
+    tfo: false
+    fast-open: false
+    servername: stall3.sni2026.netlib.re
+  - sni: 169.yuanul.com
+    type: trojan
+    password: 43e02714-3a58-4fa5-8441-5c8f2cc583b5
+    server: tr.node1link.xyz
+    port: 23017
+    name: "\U0001F1EB\U0001F1F7 法国 | FRA"
+    tfo: false
+    fast-open: false
+  - type: vless
+    name: "\U0001F1F7\U0001F1FA |RU|@wxgqlfx|41"
+    server: cdn.cloudconvert.top
+    port: 10002
+    uuid: 258a5f07-d07e-4de4-90b6-69a0ca34bab7
+    tls: true
+    flow: xtls-rprx-vision
+    skip-cert-verify: false
+    reality-opts:
+      public-key: X8bSZA_Q-ReshpPEd17oMU7YfZlHWoOEGB7HM8ZSmXk
+      short-id: abc82912
+    network: tcp
+    encryption: none
+    tfo: false
+    fast-open: false
+    servername: cdn.cloudconvert.top
+  - type: vless
+    name: "\U0001F3F4‍☠️ LinuxDo@ZSF-4"
+    server: cdn888.qzz.io
+    port: 2095
+    uuid: 7890ce31-9a25-4fd4-90e7-80e5823ff510
+    tls: false
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      headers:
+        Host: iioo.iioou.workers.dev
+      path: /
+      early-data-header-name: Sec-WebSocket-Protocol
+      max-early-data: 2560
+    encryption: none
+    tfo: false
+    fast-open: false
+  - type: vless
+    name: "\U0001F3F4‍☠️ LinuxDo@ZSF-8"
+    server: cdn888.qzz.io
+    port: 2086
+    uuid: 7890ce31-9a25-4fd4-90e7-80e5823ff510
+    tls: false
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      headers:
+        Host: iioo.iioou.workers.dev
+      path: /
+      early-data-header-name: Sec-WebSocket-Protocol
+      max-early-data: 2560
+    encryption: none
+    tfo: false
+    fast-open: false
+  - type: vless
+    name: "\U0001F3F4‍☠️ LinuxDo@ZSF-20"
+    server: cdn888.qzz.io
+    port: 2052
+    uuid: 7890ce31-9a25-4fd4-90e7-80e5823ff510
+    tls: false
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      headers:
+        Host: iioo.iioou.workers.dev
+      path: /
+      early-data-header-name: Sec-WebSocket-Protocol
+      max-early-data: 2560
+    encryption: none
+    tfo: false
+    fast-open: false
+  - type: vless
+    name: "\U0001F3F4‍☠️ LinuxDo@ZSF-24"
+    server: cdn888.qzz.io
+    port: 8080
+    uuid: 7890ce31-9a25-4fd4-90e7-80e5823ff510
+    tls: false
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      headers:
+        Host: iioo.iioou.workers.dev
+      path: /
+      early-data-header-name: Sec-WebSocket-Protocol
+      max-early-data: 2560
+    encryption: none
+    tfo: false
+    fast-open: false
+  - type: vless
+    name: "\U0001F3F4‍☠️ LinuxDo@ZSF-17"
+    server: sub.091224.xyz
+    port: 2052
+    uuid: 7890ce31-9a25-4fd4-90e7-80e5823ff510
+    tls: false
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      headers:
+        Host: iioo.iioou.workers.dev
+      path: /
+      early-data-header-name: Sec-WebSocket-Protocol
+      max-early-data: 2560
+    encryption: none
+    tfo: false
+    fast-open: false
+  - type: vless
+    name: "\U0001F3F4‍☠️ LinuxDo@ZSF-9"
+    server: sub.091224.xyz
+    port: 2082
+    uuid: 7890ce31-9a25-4fd4-90e7-80e5823ff510
+    tls: false
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      headers:
+        Host: iioo.iioou.workers.dev
+      path: /
+      early-data-header-name: Sec-WebSocket-Protocol
+      max-early-data: 2560
+    encryption: none
+    tfo: false
+    fast-open: false
+  - type: vless
+    name: "\U0001F3F4‍☠️ LinuxDo@ZSF-21"
+    server: sub.091224.xyz
+    port: 8080
+    uuid: 7890ce31-9a25-4fd4-90e7-80e5823ff510
+    tls: false
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      headers:
+        Host: iioo.iioou.workers.dev
+      path: /
+      early-data-header-name: Sec-WebSocket-Protocol
+      max-early-data: 2560
+    encryption: none
+    tfo: false
+    fast-open: false
+  - type: vless
+    name: "\U0001F1FA\U0001F1F8 美国cf"
+    server: wangcai250.cloudflare.182682.xyz
+    port: 2096
+    uuid: f61a4285-7264-4d07-9408-7b9ba1922c26
+    tls: true
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      headers:
+        Host: gaosir.unfeeling.sbs
+      path: "/Telegram\U0001F1E8\U0001F1F3@WangCai2/"
+      early-data-header-name: Sec-WebSocket-Protocol
+      max-early-data: 2560
+    encryption: none
+    tfo: false
+    fast-open: false
+    servername: gaosir.unfeeling.sbs
+  - type: vless
+    name: "\U0001F3F4‍☠️ LinuxDo@ZSF-3"
+    server: www.visa.com.sg
+    port: 2095
+    uuid: 7890ce31-9a25-4fd4-90e7-80e5823ff510
+    tls: false
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      headers:
+        Host: iioo.iioou.workers.dev
+      path: /
+      early-data-header-name: Sec-WebSocket-Protocol
+      max-early-data: 2560
+    encryption: none
+    tfo: false
+    fast-open: false
+  - skip-cert-verify: true
+    sni: joss.dus.biz.id
+    network: ws
+    ws-opts:
+      path: /Free-VPN-CF-Geo-Project/51.38.226.4=2053
+      headers:
+        Host: joss.dus.biz.id
+    type: trojan
+    password: 8bf6e7d7-23e8-4655-8f07-c3827e2d6ebf
+    server: 51.38.226.4
+    port: 2053
+    name: "\U0001F1EB\U0001F1F7 |FR|@wxgqlfx|72"
+    tfo: false
+    fast-open: false
+  - type: vless
+    name: "\U0001F1EA\U0001F1EA |EE|@wxgqlfx|50"
+    server: 38.180.164.56
+    port: 8443
+    uuid: 470df3e9-ff22-485b-94b3-7ad10ef5372a
+    tls: true
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      headers:
+        Host: kuangbao.xiejiang.site
+      path: /
+      early-data-header-name: Sec-WebSocket-Protocol
+      max-early-data: 2560
+    encryption: none
+    tfo: false
+    fast-open: false
+    servername: kuangbao.xiejiang.site
+  - name: "\U0001F1F2\U0001F1FE |MY|@wxgqlfx|53"
+    type: vmess
+    server: 85.211.181.47
+    port: 16645
+    cipher: auto
+    uuid: af08c541-de35-4088-93ea-aef801e0330a
+    alterId: 0
+    tls: false
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 9871ee323ce484e92b52d34ee50687ce.mobgslb.tbcache.com
+    client-fingerprint: ''
+    tfo: false
+    fast-open: false
+  - type: vless
+    name: "\U0001F1E6\U0001F1FA |AU|@wxgqlfx|70"
+    server: 192.9.190.80
+    port: 23862
+    uuid: 470df3e9-ff22-485b-94b3-7ad10ef5372a
+    tls: true
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      headers:
+        Host: kuangbao.xiejiang.site
+      path: /
+      early-data-header-name: Sec-WebSocket-Protocol
+      max-early-data: 2560
+    encryption: none
+    tfo: false
+    fast-open: false
+    servername: kuangbao.xiejiang.site
+  - type: vless
+    name: "\U0001F1E9\U0001F1EA |DE|@wxgqlfx|73"
+    server: 51.195.43.174
+    port: 8443
+    uuid: 470df3e9-ff22-485b-94b3-7ad10ef5372a
+    tls: true
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      headers:
+        Host: kuangbao.xiejiang.site
+      path: /
+      early-data-header-name: Sec-WebSocket-Protocol
+      max-early-data: 2560
+    encryption: none
+    tfo: false
+    fast-open: false
+    servername: kuangbao.xiejiang.site
+  - type: hysteria2
+    name: "\U0001F1FA\U0001F1F8 美国1"
+    server: 15.204.129.38
+    port: 33333
+    password: c8750ad3-8ba9-4b33-bbdb-e7798845a629
+    skip-cert-verify: true
+    tfo: false
+    fast-open: false
+  - type: vless
+    name: "\U0001F1F0\U0001F1F7 韩国"
+    server: 147.75.225.105
+    port: 443
+    uuid: f61a4285-7264-4d07-9408-7b9ba1922c26
+    tls: true
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      headers:
+        Host: gaosir.unfeeling.sbs
+      path: /节点狂魔/
+    encryption: none
+    tfo: false
+    fast-open: false
+    servername: gaosir.unfeeling.sbs
+  - skip-cert-verify: true
+    sni: www.alibaba.com
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: www.alibaba.com
+    type: trojan
+    password: 8c92b985-02fc-4bc1-8cd7-a12e5aae243b
+    server: 13.250.51.147
+    port: 20230
+    name: "\U0001F1F8\U0001F1EC SG AMAZON 03"
+    tfo: false
+    fast-open: false
+  - skip-cert-verify: true
+    sni: www.alibaba.com
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: www.alibaba.com
+    type: trojan
+    password: 8c92b985-02fc-4bc1-8cd7-a12e5aae243b
+    server: 47.128.253.144
+    port: 20230
+    name: "\U0001F1F8\U0001F1EC SG AMAZON 04"
+    tfo: false
+    fast-open: false
+  - type: vless
+    name: "\U0001F1FA\U0001F1F8 美国"
+    server: 104.19.50.238
+    port: 2096
+    uuid: f61a4285-7264-4d07-9408-7b9ba1922c26
+    tls: true
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      headers:
+        Host: gaosir.unfeeling.sbs
+      path: /telegram@节点狂魔/
+    encryption: none
+    tfo: false
+    fast-open: false
+    servername: gaosir.unfeeling.sbs
+  - type: ss
+    server: 175.29.22.133
+    port: 54261
+    cipher: 2022-blake3-aes-128-gcm
+    password: 'MjA0YzgwZjBlM2ZkNmRlNA==:YzU3OWY2MTYtNmE4ZS00Yw=='
+    name: "\U0001F1EF\U0001F1F5 JP NTT 05"
+    tfo: false
+    fast-open: false
+  - skip-cert-verify: true
+    sni: xj.cokecloud.top
+    type: trojan
+    password: 58758a31-27b4-48c3-877a-dc77bc062111
+    server: 178.239.124.134
+    port: 32283
+    name: "\U0001F1EF\U0001F1F5 JP BAGE 07"
+    tfo: false
+    fast-open: false
+  - name: "\U0001F1EC\U0001F1E7 GB DIGITALOCEAN 03"
+    type: vmess
+    server: 103.181.165.243
+    port: 26116
+    cipher: auto
+    uuid: aa15b97a-24b1-3a31-824a-bc52f5a15bac
+    alterId: 0
+    tls: false
+    client-fingerprint: ''
+    tfo: false
+    fast-open: false
+  - name: "\U0001F1EE\U0001F1F1 IL AS 01"
+    type: vmess
+    server: 103.181.165.243
+    port: 26145
+    cipher: auto
+    uuid: aa15b97a-24b1-3a31-824a-bc52f5a15bac
+    alterId: 0
+    tls: false
+    client-fingerprint: ''
+    tfo: false
+    fast-open: false
+  - type: vless
+    name: "\U0001F1FA\U0001F1F8 No.539_[US]❌\U0001F9EAsalmoncloud_x0.5_1000M_美国/163/4837/cmi/Netflix/gpt"
+    server: 104.234.4.120
+    port: 8080
+    uuid: 1e503e46-5ab8-4f79-8cd1-73bac4bcd102
+    tls: true
+    flow: xtls-rprx-vision
+    client-fingerprint: random
+    skip-cert-verify: false
+    reality-opts:
+      public-key: synxygq0ozctiW0jNF1mmvAI9PainW0rBfqe11LkeAM
+    network: tcp
+    encryption: none
+    tfo: false
+    fast-open: false
+    servername: swdist.apple.com
+  - type: vless
+    name: "\U0001F1EF\U0001F1F5 No.517_[JP]\U0001F9EAisif_x1.0_1000M_日本/CTGGIA/9929/CMIN2/解锁Netflix/"
+    server: 46.3.46.40
+    port: 8080
+    uuid: 1e503e46-5ab8-4f79-8cd1-73bac4bcd102
+    tls: true
+    flow: xtls-rprx-vision
+    client-fingerprint: random
+    skip-cert-verify: false
+    reality-opts:
+      public-key: synxygq0ozctiW0jNF1mmvAI9PainW0rBfqe11LkeAM
+    network: tcp
+    encryption: none
+    tfo: false
+    fast-open: false
+    servername: swdist.apple.com
+  - type: vless
+    name: "\U0001F1E8\U0001F1F3 台湾"
+    server: 210.61.97.241
+    port: 81
+    uuid: f61a4285-7264-4d07-9408-7b9ba1922c26
+    tls: true
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      headers:
+        Host: gaosir.unfeeling.sbs
+      path: /X@节点狂魔/
+      early-data-header-name: Sec-WebSocket-Protocol
+      max-early-data: 2560
+    encryption: none
+    tfo: false
+    fast-open: false
+    servername: gaosir.unfeeling.sbs
+  - type: ss
+    server: 107.209.62.155
+    port: 25942
+    cipher: 2022-blake3-aes-256-gcm
+    password: >-
+      Nlf42W3DstSmxzkUc62a8DOqJIhqOD+L12dHT1cOo9s=:KAo44wrpwKQPsUMZdxp0euCY54P9rZUZX3qPVVRR2QA=
+    name: "\U0001F3F4‍☠️ v2zt06d6"
+    tfo: false
+    fast-open: false
+  - name: "\U0001F1EE\U0001F1F3 印度 01"
+    server: xdd.dashuai.cyou
+    port: 45073
+    type: vmess
+    uuid: dbfe2c8f-3ae0-47e6-8c82-6a1fe8e3b912
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1E8\U0001F1F3 台湾 05"
+    server: haa.dashuai.cyou
+    port: 45078
+    type: vmess
+    uuid: 9772652b-977c-4f77-b397-42fe238b25ae
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1EE\U0001F1F3 印度 12"
+    server: haa.dashuai.cyou
+    port: 45074
+    type: vmess
+    uuid: 829c0338-23ce-4b17-91dd-e3d5c42c8aef
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1EF\U0001F1F5 日本 31"
+    server: 120.241.236.228
+    port: 64933
+    type: ss
+    cipher: chacha20-ietf-poly1305
+    password: 32e0a569-3459-4f6d-a475-6d5375549543
+    udp: true
+  - name: "\U0001F1F8\U0001F1EC 新加坡 19"
+    server: haa.dashuai.cyou
+    port: 45054
+    type: vmess
+    uuid: 048c4bfe-d622-47d2-9f1d-39fe1cdb84e8
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1EB\U0001F1F7 法国 23"
+    server: xdd.dashuai.cyou
+    port: 45071
+    type: vmess
+    uuid: 048c4bfe-d622-47d2-9f1d-39fe1cdb84e8
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1F8\U0001F1EC 新加坡 14"
+    server: haa.dashuai.cyou
+    port: 45054
+    type: vmess
+    uuid: 82e3059a-9468-4c12-9a12-4e2660bd2634
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1ED\U0001F1F0 香港 22"
+    server: xdd.dashuai.cyou
+    port: 45051
+    type: vmess
+    uuid: b703dfc9-ed3e-4cbe-b9fc-6aaff19ce2c0
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1E6\U0001F1FA 澳大利亚 23"
+    server: xdd.dashuai.cyou
+    port: 45063
+    type: vmess
+    uuid: e101c38a-672f-47de-a420-0c2df5b0902f
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1EE\U0001F1F3 印度 27"
+    server: xdd.dashuai.cyou
+    port: 45073
+    type: vmess
+    uuid: e101c38a-672f-47de-a420-0c2df5b0902f
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1EB\U0001F1F7 法国 17"
+    server: haa.dashuai.cyou
+    port: 45072
+    type: vmess
+    uuid: 1e8b5fbb-e0aa-409b-8ec7-3282657f6853
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1F8\U0001F1EC 新加坡 02"
+    server: xdd.dashuai.cyou
+    port: 45055
+    type: vmess
+    uuid: 62d88865-5a2b-42b1-8101-9be0a1857660
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1E8\U0001F1F3 台湾 03"
+    server: haa.dashuai.cyou
+    port: 45078
+    type: vmess
+    uuid: 82e3059a-9468-4c12-9a12-4e2660bd2634
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1EF\U0001F1F5 日本 24"
+    server: xdd.dashuai.cyou
+    port: 45057
+    type: vmess
+    uuid: 829c0338-23ce-4b17-91dd-e3d5c42c8aef
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1FA\U0001F1F8 美国 31"
+    server: 172.66.44.230
+    port: 8443
+    type: trojan
+    password: '8r<[9''l6hAO#8ZQi'
+    sni: Koma-YT.PAGeS.Dev
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /tro8sFW1S91B6sZrM1
+      headers:
+        Host: Koma-YT.PAGeS.Dev
+    udp: true
+  - name: "\U0001F1E7\U0001F1F7 巴西 02"
+    server: slur.izenny.com
+    port: 57577
+    type: ss
+    cipher: chacha20-ietf-poly1305
+    password: db8a0e6b-5fd7-435d-9558-5c86b0679c4d
+    udp: true
+  - name: "\U0001F1E6\U0001F1FA 澳大利亚 10"
+    server: xdd.dashuai.cyou
+    port: 45063
+    type: vmess
+    uuid: 19a4bcc3-3bd8-412a-b920-05417062b474
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1EB\U0001F1F7 法国 27"
+    server: haa.dashuai.cyou
+    port: 45072
+    type: vmess
+    uuid: d1b20c5c-9768-4880-b34e-58b15c34f430
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1EE\U0001F1F8 冰岛 02"
+    server: slur.izenny.com
+    port: 32009
+    type: ss
+    cipher: chacha20-ietf-poly1305
+    password: d9b85218-da37-42a7-8906-67bab810252c
+    udp: true
+  - name: "\U0001F1EF\U0001F1F5 日本 27"
+    server: xdd.dashuai.cyou
+    port: 45057
+    type: vmess
+    uuid: dbfe2c8f-3ae0-47e6-8c82-6a1fe8e3b912
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1F8\U0001F1EC 新加坡 04"
+    server: xdd.dashuai.cyou
+    port: 45055
+    type: vmess
+    uuid: e101c38a-672f-47de-a420-0c2df5b0902f
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1EE\U0001F1F3 印度 22"
+    server: haa.dashuai.cyou
+    port: 45074
+    type: vmess
+    uuid: 19a4bcc3-3bd8-412a-b920-05417062b474
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1EE\U0001F1F3 印度 14"
+    server: xdd.dashuai.cyou
+    port: 45073
+    type: vmess
+    uuid: 048c4bfe-d622-47d2-9f1d-39fe1cdb84e8
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1EB\U0001F1F7 法国 02"
+    server: haa.dashuai.cyou
+    port: 45072
+    type: vmess
+    uuid: 19a4bcc3-3bd8-412a-b920-05417062b474
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1EB\U0001F1F7 法国 07"
+    server: xdd.dashuai.cyou
+    port: 45071
+    type: vmess
+    uuid: 829c0338-23ce-4b17-91dd-e3d5c42c8aef
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1EB\U0001F1F7 法国 32"
+    server: 62.210.10.186
+    port: 50011
+    type: hysteria
+    auth_str: dongtaiwang.com
+    auth-str: dongtaiwang.com
+    up: 11 Mbps
+    down: 55 Mbps
+    protocol: udp
+    sni: apple.com
+    skip-cert-verify: true
+    alpn:
+      - h3
+    udp: true
+  - name: "\U0001F1E6\U0001F1FA 澳大利亚 04"
+    server: haa.dashuai.cyou
+    port: 45062
+    type: vmess
+    uuid: 829c0338-23ce-4b17-91dd-e3d5c42c8aef
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1ED\U0001F1F0 香港 02"
+    server: xdd.dashuai.cyou
+    port: 45051
+    type: vmess
+    uuid: 1e8b5fbb-e0aa-409b-8ec7-3282657f6853
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1EC\U0001F1E7 英国 04"
+    server: v36.heduian.link
+    port: 30836
+    type: vmess
+    uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484
+    alterId: 2
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1FA\U0001F1F8 美国 07"
+    server: haa.dashuai.cyou
+    port: 45052
+    type: vmess
+    uuid: 82e3059a-9468-4c12-9a12-4e2660bd2634
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1EE\U0001F1F3 印度 23"
+    server: haa.dashuai.cyou
+    port: 45074
+    type: vmess
+    uuid: e709215a-8cf5-48c3-b655-429d9b91ab67
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1E8\U0001F1E6 加拿大 30"
+    server: haa.dashuai.cyou
+    port: 45064
+    type: vmess
+    uuid: 9772652b-977c-4f77-b397-42fe238b25ae
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1F3\U0001F1F1 荷兰 01"
+    server: 51.15.23.108
+    port: 989
+    type: ss
+    cipher: aes-256-cfb
+    password: f8f7aCzcPKbsF8p3
+    udp: true
+  - name: "\U0001F1E8\U0001F1E6 加拿大 17"
+    server: xdd.dashuai.cyou
+    port: 45065
+    type: vmess
+    uuid: 048c4bfe-d622-47d2-9f1d-39fe1cdb84e8
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1FA\U0001F1F8 美国 16"
+    server: haa.dashuai.cyou
+    port: 45052
+    type: vmess
+    uuid: 048c4bfe-d622-47d2-9f1d-39fe1cdb84e8
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1E8\U0001F1E6 加拿大 27"
+    server: xdd.dashuai.cyou
+    port: 45065
+    type: vmess
+    uuid: dbfe2c8f-3ae0-47e6-8c82-6a1fe8e3b912
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1ED\U0001F1F0 香港 38"
+    server: cdnfire.xiaomispeed.com
+    port: 21103
+    type: trojan
+    password: e4976559-623f-42f6-9566-f09209ad5ea0
+    sni: cdnfire.xiaomispeed.com
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1E6\U0001F1FA 澳大利亚 19"
+    server: xdd.dashuai.cyou
+    port: 45063
+    type: vmess
+    uuid: 9772652b-977c-4f77-b397-42fe238b25ae
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1E6\U0001F1FA 澳大利亚 22"
+    server: xdd.dashuai.cyou
+    port: 45063
+    type: vmess
+    uuid: e6882bd0-21a3-4cbb-b35f-40e188fb5469
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1FA\U0001F1F8 美国 01"
+    server: haa.dashuai.cyou
+    port: 45052
+    type: vmess
+    uuid: 83636c0c-f315-4089-8bda-3e419fb054ed
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1E6\U0001F1FA 澳大利亚 07"
+    server: xdd.dashuai.cyou
+    port: 45063
+    type: vmess
+    uuid: 048c4bfe-d622-47d2-9f1d-39fe1cdb84e8
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1EE\U0001F1F3 印度 29"
+    server: haa.dashuai.cyou
+    port: 45074
+    type: vmess
+    uuid: 1e8b5fbb-e0aa-409b-8ec7-3282657f6853
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1E8\U0001F1F3 台湾 02"
+    server: haa.dashuai.cyou
+    port: 45078
+    type: vmess
+    uuid: e101c38a-672f-47de-a420-0c2df5b0902f
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1E8\U0001F1E6 加拿大 10"
+    server: xdd.dashuai.cyou
+    port: 45065
+    type: vmess
+    uuid: e709215a-8cf5-48c3-b655-429d9b91ab67
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1E8\U0001F1E6 加拿大 25"
+    server: haa.dashuai.cyou
+    port: 45064
+    type: vmess
+    uuid: 82e3059a-9468-4c12-9a12-4e2660bd2634
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1F8\U0001F1EC 新加坡 05"
+    server: haa.dashuai.cyou
+    port: 45054
+    type: vmess
+    uuid: c5b6126b-d9f7-4402-b0fb-bda976fa5c62
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1E8\U0001F1E6 加拿大 07"
+    server: xdd.dashuai.cyou
+    port: 45065
+    type: vmess
+    uuid: 62d88865-5a2b-42b1-8101-9be0a1857660
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1ED\U0001F1F0 香港 19"
+    server: haa.dashuai.cyou
+    port: 45050
+    type: vmess
+    uuid: b703dfc9-ed3e-4cbe-b9fc-6aaff19ce2c0
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1F8\U0001F1EC 新加坡 27"
+    server: haa.dashuai.cyou
+    port: 45054
+    type: vmess
+    uuid: 62d88865-5a2b-42b1-8101-9be0a1857660
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1E8\U0001F1E6 加拿大 04"
+    server: xdd.dashuai.cyou
+    port: 45065
+    type: vmess
+    uuid: 82e3059a-9468-4c12-9a12-4e2660bd2634
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1EF\U0001F1F5 日本 08"
+    server: haa.dashuai.cyou
+    port: 45056
+    type: vmess
+    uuid: e101c38a-672f-47de-a420-0c2df5b0902f
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1EB\U0001F1F7 法国 06"
+    server: haa.dashuai.cyou
+    port: 45072
+    type: vmess
+    uuid: 83636c0c-f315-4089-8bda-3e419fb054ed
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1F8\U0001F1EC 新加坡 25"
+    server: haa.dashuai.cyou
+    port: 45054
+    type: vmess
+    uuid: e6882bd0-21a3-4cbb-b35f-40e188fb5469
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1ED\U0001F1F0 香港 33"
+    server: slur.izenny.com
+    port: 55407
+    type: ss
+    cipher: chacha20-ietf-poly1305
+    password: db8a0e6b-5fd7-435d-9558-5c86b0679c4d
+    udp: true
+  - name: "\U0001F1EF\U0001F1F5 日本 35"
+    server: ss.033.node-for-bigairport.win
+    port: 10078
+    type: ss
+    cipher: aes-256-gcm
+    password: c69374da-2208-4cbd-b81e-cdf88b5e7f53
+    udp: true
+  - name: "\U0001F1EE\U0001F1F3 印度 04"
+    server: haa.dashuai.cyou
+    port: 45074
+    type: vmess
+    uuid: e101c38a-672f-47de-a420-0c2df5b0902f
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1FA\U0001F1F8 美国 35"
+    server: v24.heduian.link
+    port: 30824
+    type: vmess
+    uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484
+    alterId: 2
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1FA\U0001F1F8 美国 17"
+    server: haa.dashuai.cyou
+    port: 45052
+    type: vmess
+    uuid: dbfe2c8f-3ae0-47e6-8c82-6a1fe8e3b912
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1EB\U0001F1F7 法国 25"
+    server: haa.dashuai.cyou
+    port: 45072
+    type: vmess
+    uuid: b703dfc9-ed3e-4cbe-b9fc-6aaff19ce2c0
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1FA\U0001F1F8 美国 42"
+    server: 3.143.235.221
+    port: 32252
+    type: vless
+    uuid: f0a44f8f-c01f-490c-a6eb-29106a2509a4
+    tls: true
+    alpn:
+      - h2%2Chttp%2F1.1
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-mode: gun
+      grpc-service-name: www.bing.com
+    udp: true
+    servername: 3.143.235.221
+  - name: "\U0001F1E8\U0001F1F3 台湾 16"
+    server: xdd.dashuai.cyou
+    port: 45077
+    type: vmess
+    uuid: e6882bd0-21a3-4cbb-b35f-40e188fb5469
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1ED\U0001F1F0 香港 04"
+    server: xdd.dashuai.cyou
+    port: 45051
+    type: vmess
+    uuid: 829c0338-23ce-4b17-91dd-e3d5c42c8aef
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1E8\U0001F1F3 台湾 06"
+    server: xdd.dashuai.cyou
+    port: 45077
+    type: vmess
+    uuid: e709215a-8cf5-48c3-b655-429d9b91ab67
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1FA\U0001F1F8 美国 23"
+    server: xdd.dashuai.cyou
+    port: 45053
+    type: vmess
+    uuid: e6882bd0-21a3-4cbb-b35f-40e188fb5469
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1E8\U0001F1E6 加拿大 29"
+    server: xdd.dashuai.cyou
+    port: 45065
+    type: vmess
+    uuid: b703dfc9-ed3e-4cbe-b9fc-6aaff19ce2c0
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1E8\U0001F1E6 加拿大 02"
+    server: haa.dashuai.cyou
+    port: 45064
+    type: vmess
+    uuid: 048c4bfe-d622-47d2-9f1d-39fe1cdb84e8
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1E6\U0001F1FA 澳大利亚 14"
+    server: xdd.dashuai.cyou
+    port: 45063
+    type: vmess
+    uuid: 829c0338-23ce-4b17-91dd-e3d5c42c8aef
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1EF\U0001F1F5 日本 20"
+    server: haa.dashuai.cyou
+    port: 45056
+    type: vmess
+    uuid: e709215a-8cf5-48c3-b655-429d9b91ab67
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1ED\U0001F1F0 香港 15"
+    server: xdd.dashuai.cyou
+    port: 45051
+    type: vmess
+    uuid: 19a4bcc3-3bd8-412a-b920-05417062b474
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1E6\U0001F1FA 澳大利亚 27"
+    server: haa.dashuai.cyou
+    port: 45062
+    type: vmess
+    uuid: dbfe2c8f-3ae0-47e6-8c82-6a1fe8e3b912
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1F0\U0001F1F7 韩国 02"
+    server: 218.152.224.10
+    port: 19187
+    type: vless
+    uuid: 00000000-0000-4000-8000-000000000000
+    tls: true
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /@Marisa_kristi
+      headers:
+        Host: miku.mikuru.ip-ddns.com
+    udp: true
+    servername: miku.mikuru.ip-ddns.com
+  - name: "\U0001F1EE\U0001F1F3 印度 30"
+    server: xdd.dashuai.cyou
+    port: 45073
+    type: vmess
+    uuid: e6882bd0-21a3-4cbb-b35f-40e188fb5469
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1EE\U0001F1EA 爱尔兰 01"
+    server: 54.77.192.158
+    port: 443
+    type: ss
+    cipher: aes-256-cfb
+    password: amazonskr05
+    udp: true
+  - name: "\U0001F1E8\U0001F1F3 台湾 30"
+    server: xdd.dashuai.cyou
+    port: 45077
+    type: vmess
+    uuid: 83636c0c-f315-4089-8bda-3e419fb054ed
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1E8\U0001F1E6 加拿大 12"
+    server: xdd.dashuai.cyou
+    port: 45065
+    type: vmess
+    uuid: 9772652b-977c-4f77-b397-42fe238b25ae
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1FA\U0001F1F8 美国 41"
+    server: 120.241.236.228
+    port: 64936
+    type: ss
+    cipher: chacha20-ietf-poly1305
+    password: 32e0a569-3459-4f6d-a475-6d5375549543
+    udp: true
+  - name: "\U0001F1EF\U0001F1F5 日本 33"
+    server: 120.241.236.228
+    port: 64932
+    type: ss
+    cipher: chacha20-ietf-poly1305
+    password: 32e0a569-3459-4f6d-a475-6d5375549543
+    udp: true
+  - name: "\U0001F1EF\U0001F1F5 日本 07"
+    server: haa.dashuai.cyou
+    port: 45056
+    type: vmess
+    uuid: 048c4bfe-d622-47d2-9f1d-39fe1cdb84e8
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1E8\U0001F1F3 台湾 08"
+    server: xdd.dashuai.cyou
+    port: 45077
+    type: vmess
+    uuid: 82e3059a-9468-4c12-9a12-4e2660bd2634
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1E6\U0001F1FA 澳大利亚 28"
+    server: xdd.dashuai.cyou
+    port: 45063
+    type: vmess
+    uuid: dbfe2c8f-3ae0-47e6-8c82-6a1fe8e3b912
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1EE\U0001F1F3 印度 31"
+    server: ying.ezyun.cc
+    port: 37460
+    type: vless
+    uuid: dfdd778b-6e19-4737-9c7a-7c7efc55d9f1
+    tls: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: 5TbFt7fsLCiuhz1P_tPuVeGpQ7yGILHZ1V-uOvWoaAE
+      short-id: 5afdd046
+    client-fingerprint: ios
+    network: tcp
+    udp: true
+    servername: maihao.de
+  - name: "\U0001F1EB\U0001F1F7 法国 09"
+    server: haa.dashuai.cyou
+    port: 45072
+    type: vmess
+    uuid: dbfe2c8f-3ae0-47e6-8c82-6a1fe8e3b912
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1F8\U0001F1EC 新加坡 06"
+    server: xdd.dashuai.cyou
+    port: 45055
+    type: vmess
+    uuid: e709215a-8cf5-48c3-b655-429d9b91ab67
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1F8\U0001F1EC 新加坡 20"
+    server: haa.dashuai.cyou
+    port: 45054
+    type: vmess
+    uuid: d1b20c5c-9768-4880-b34e-58b15c34f430
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1ED\U0001F1F0 香港 31"
+    server: slur.izenny.com
+    port: 55407
+    type: ss
+    cipher: chacha20-ietf-poly1305
+    password: d9b85218-da37-42a7-8906-67bab810252c
+    udp: true
+  - name: "\U0001F1EE\U0001F1E9 印度尼西亚 08"
+    server: my.xn--9kqx4sc0n.shop
+    port: 21400
+    type: hysteria2
+    password: afc8e385-dc0f-4b26-a5ed-b0fbf08b9df6
+    auth: afc8e385-dc0f-4b26-a5ed-b0fbf08b9df6
+    skip-cert-verify: false
+    udp: true
+    sni: my.xn--9kqx4sc0n.shop
+  - name: "\U0001F1EC\U0001F1E7 英国 03"
+    server: 13.40.106.210
+    port: 443
+    type: ss
+    cipher: aes-256-cfb
+    password: amazonskr05
+    udp: true
+  - name: "\U0001F1ED\U0001F1F0 香港 39"
+    server: cdnfire.xiaomispeed.com
+    port: 21102
+    type: trojan
+    password: e4976559-623f-42f6-9566-f09209ad5ea0
+    sni: cdnfire.xiaomispeed.com
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1ED\U0001F1F0 香港家宽 01"
+    server: fe935834-t63340-tao3bn-ggww.hk3.p5pv.com
+    port: 80
+    type: vmess
+    uuid: bcc58e88-e147-11ec-b286-f23c91cfbbc9
+    alterId: 2
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: broadcastlv.chat.bilibili.com
+    udp: true
+  - name: "\U0001F1E6\U0001F1FA 澳大利亚 20"
+    server: xdd.dashuai.cyou
+    port: 45063
+    type: vmess
+    uuid: 62d88865-5a2b-42b1-8101-9be0a1857660
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1EB\U0001F1F7 法国 13"
+    server: haa.dashuai.cyou
+    port: 45072
+    type: vmess
+    uuid: e101c38a-672f-47de-a420-0c2df5b0902f
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1E8\U0001F1F3 台湾 32"
+    server: jry.izenny.com
+    port: 27689
+    type: ss
+    cipher: chacha20-ietf-poly1305
+    password: 4c640920-78b9-4f00-af06-69f47a0b2715
+    udp: true
+  - name: "\U0001F1EF\U0001F1F5 日本 04"
+    server: xdd.dashuai.cyou
+    port: 45057
+    type: vmess
+    uuid: 82e3059a-9468-4c12-9a12-4e2660bd2634
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1EB\U0001F1F7 法国 03"
+    server: haa.dashuai.cyou
+    port: 45072
+    type: vmess
+    uuid: 829c0338-23ce-4b17-91dd-e3d5c42c8aef
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1EB\U0001F1F7 法国 20"
+    server: haa.dashuai.cyou
+    port: 45072
+    type: vmess
+    uuid: 048c4bfe-d622-47d2-9f1d-39fe1cdb84e8
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1ED\U0001F1F0 香港 03"
+    server: haa.dashuai.cyou
+    port: 45050
+    type: vmess
+    uuid: c5b6126b-d9f7-4402-b0fb-bda976fa5c62
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1E8\U0001F1F3 台湾 19"
+    server: haa.dashuai.cyou
+    port: 45078
+    type: vmess
+    uuid: 83636c0c-f315-4089-8bda-3e419fb054ed
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1E8\U0001F1F3 台湾 14"
+    server: haa.dashuai.cyou
+    port: 45078
+    type: vmess
+    uuid: b703dfc9-ed3e-4cbe-b9fc-6aaff19ce2c0
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1F8\U0001F1EC 新加坡 26"
+    server: haa.dashuai.cyou
+    port: 45054
+    type: vmess
+    uuid: 83636c0c-f315-4089-8bda-3e419fb054ed
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1F0\U0001F1F7 韩国 01"
+    server: 152.70.92.69
+    port: 80
+    type: vmess
+    uuid: bb9c3993-a4b9-4dad-aeb9-ac86371ae68b
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: false
+    network: http
+    http-opts:
+      method: GET
+      path:
+        - /
+    udp: true
+  - name: "\U0001F1ED\U0001F1F0 香港 24"
+    server: xdd.dashuai.cyou
+    port: 45051
+    type: vmess
+    uuid: 9772652b-977c-4f77-b397-42fe238b25ae
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1E8\U0001F1F3 台湾 17"
+    server: haa.dashuai.cyou
+    port: 45078
+    type: vmess
+    uuid: c5b6126b-d9f7-4402-b0fb-bda976fa5c62
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1ED\U0001F1F0 香港 07"
+    server: xdd.dashuai.cyou
+    port: 45051
+    type: vmess
+    uuid: c5b6126b-d9f7-4402-b0fb-bda976fa5c62
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1ED\U0001F1F0 香港家宽 06"
+    server: 120.241.236.228
+    port: 64930
+    type: ss
+    cipher: chacha20-ietf-poly1305
+    password: 32e0a569-3459-4f6d-a475-6d5375549543
+    udp: true
+  - name: "\U0001F1E8\U0001F1F3 台湾 18"
+    server: xdd.dashuai.cyou
+    port: 45077
+    type: vmess
+    uuid: 829c0338-23ce-4b17-91dd-e3d5c42c8aef
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1EB\U0001F1F7 法国 28"
+    server: haa.dashuai.cyou
+    port: 45072
+    type: vmess
+    uuid: e6882bd0-21a3-4cbb-b35f-40e188fb5469
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1EF\U0001F1F5 日本 22"
+    server: xdd.dashuai.cyou
+    port: 45057
+    type: vmess
+    uuid: 19a4bcc3-3bd8-412a-b920-05417062b474
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1ED\U0001F1F0 香港 13"
+    server: haa.dashuai.cyou
+    port: 45050
+    type: vmess
+    uuid: 9772652b-977c-4f77-b397-42fe238b25ae
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1F8\U0001F1EC 新加坡 10"
+    server: xdd.dashuai.cyou
+    port: 45055
+    type: vmess
+    uuid: 048c4bfe-d622-47d2-9f1d-39fe1cdb84e8
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1E9\U0001F1EA 德国 03"
+    server: 63.178.13.35
+    port: 443
+    type: ss
+    cipher: aes-256-cfb
+    password: amazonskr05
+    udp: true
+  - name: "\U0001F1FA\U0001F1F8 美国 13"
+    server: haa.dashuai.cyou
+    port: 45052
+    type: vmess
+    uuid: e709215a-8cf5-48c3-b655-429d9b91ab67
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1E8\U0001F1F3 台湾 27"
+    server: xdd.dashuai.cyou
+    port: 45077
+    type: vmess
+    uuid: c5b6126b-d9f7-4402-b0fb-bda976fa5c62
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1EB\U0001F1F7 法国 08"
+    server: haa.dashuai.cyou
+    port: 45072
+    type: vmess
+    uuid: 9772652b-977c-4f77-b397-42fe238b25ae
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1EE\U0001F1F1 以色列 01"
+    server: slur.izenny.com
+    port: 30348
+    type: ss
+    cipher: chacha20-ietf-poly1305
+    password: d9b85218-da37-42a7-8906-67bab810252c
+    udp: true
+  - name: "\U0001F1EE\U0001F1F8 冰岛 01"
+    server: slur.izenny.com
+    port: 32009
+    type: ss
+    cipher: chacha20-ietf-poly1305
+    password: db8a0e6b-5fd7-435d-9558-5c86b0679c4d
+    udp: true
+  - name: "\U0001F1F8\U0001F1EC 新加坡 13"
+    server: xdd.dashuai.cyou
+    port: 45055
+    type: vmess
+    uuid: 82e3059a-9468-4c12-9a12-4e2660bd2634
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1F8\U0001F1EC 新加坡 24"
+    server: xdd.dashuai.cyou
+    port: 45055
+    type: vmess
+    uuid: dbfe2c8f-3ae0-47e6-8c82-6a1fe8e3b912
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1F8\U0001F1EC 新加坡 09"
+    server: haa.dashuai.cyou
+    port: 45054
+    type: vmess
+    uuid: 9772652b-977c-4f77-b397-42fe238b25ae
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1EB\U0001F1F7 法国 31"
+    server: 195.154.200.40
+    port: 15010
+    type: hysteria
+    auth_str: dongtaiwang.com
+    auth-str: dongtaiwang.com
+    up: 100
+    down: 100
+    protocol: udp
+    sni: apple.com
+    skip-cert-verify: true
+    alpn:
+      - h3
+    udp: true
+  - name: "\U0001F1FA\U0001F1F8 美国 33"
+    server: slur.izenny.com
+    port: 40063
+    type: ss
+    cipher: chacha20-ietf-poly1305
+    password: db8a0e6b-5fd7-435d-9558-5c86b0679c4d
+    udp: true
+  - name: "\U0001F1E8\U0001F1E6 加拿大 06"
+    server: haa.dashuai.cyou
+    port: 45064
+    type: vmess
+    uuid: d1b20c5c-9768-4880-b34e-58b15c34f430
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1E8\U0001F1E6 加拿大 24"
+    server: haa.dashuai.cyou
+    port: 45064
+    type: vmess
+    uuid: dbfe2c8f-3ae0-47e6-8c82-6a1fe8e3b912
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1E6\U0001F1FA 澳大利亚 21"
+    server: haa.dashuai.cyou
+    port: 45062
+    type: vmess
+    uuid: 62d88865-5a2b-42b1-8101-9be0a1857660
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1EE\U0001F1F3 印度 15"
+    server: xdd.dashuai.cyou
+    port: 45073
+    type: vmess
+    uuid: 82e3059a-9468-4c12-9a12-4e2660bd2634
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1E8\U0001F1E6 加拿大 14"
+    server: haa.dashuai.cyou
+    port: 45064
+    type: vmess
+    uuid: 829c0338-23ce-4b17-91dd-e3d5c42c8aef
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1EE\U0001F1F3 印度 21"
+    server: xdd.dashuai.cyou
+    port: 45073
+    type: vmess
+    uuid: 62d88865-5a2b-42b1-8101-9be0a1857660
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1E6\U0001F1FA 澳大利亚 06"
+    server: xdd.dashuai.cyou
+    port: 45063
+    type: vmess
+    uuid: c5b6126b-d9f7-4402-b0fb-bda976fa5c62
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1FA\U0001F1F8 美国 09"
+    server: xdd.dashuai.cyou
+    port: 45053
+    type: vmess
+    uuid: 83636c0c-f315-4089-8bda-3e419fb054ed
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1FA\U0001F1F8 美国 12"
+    server: haa.dashuai.cyou
+    port: 45052
+    type: vmess
+    uuid: 1e8b5fbb-e0aa-409b-8ec7-3282657f6853
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1E8\U0001F1F3 台湾 09"
+    server: xdd.dashuai.cyou
+    port: 45077
+    type: vmess
+    uuid: b703dfc9-ed3e-4cbe-b9fc-6aaff19ce2c0
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1EE\U0001F1F3 印度 17"
+    server: xdd.dashuai.cyou
+    port: 45073
+    type: vmess
+    uuid: 83636c0c-f315-4089-8bda-3e419fb054ed
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1F8\U0001F1EC 新加坡 30"
+    server: haa.dashuai.cyou
+    port: 45054
+    type: vmess
+    uuid: 19a4bcc3-3bd8-412a-b920-05417062b474
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1EF\U0001F1F5 日本 19"
+    server: haa.dashuai.cyou
+    port: 45056
+    type: vmess
+    uuid: 9772652b-977c-4f77-b397-42fe238b25ae
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1E8\U0001F1E6 加拿大 18"
+    server: xdd.dashuai.cyou
+    port: 45065
+    type: vmess
+    uuid: 829c0338-23ce-4b17-91dd-e3d5c42c8aef
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1EB\U0001F1F7 法国 26"
+    server: haa.dashuai.cyou
+    port: 45072
+    type: vmess
+    uuid: e709215a-8cf5-48c3-b655-429d9b91ab67
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1EF\U0001F1F5 日本 02"
+    server: xdd.dashuai.cyou
+    port: 45057
+    type: vmess
+    uuid: d1b20c5c-9768-4880-b34e-58b15c34f430
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1FA\U0001F1F8 美国 08"
+    server: xdd.dashuai.cyou
+    port: 45053
+    type: vmess
+    uuid: 1e8b5fbb-e0aa-409b-8ec7-3282657f6853
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1E6\U0001F1FA 澳大利亚 15"
+    server: haa.dashuai.cyou
+    port: 45062
+    type: vmess
+    uuid: 048c4bfe-d622-47d2-9f1d-39fe1cdb84e8
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1E8\U0001F1F3 台湾 28"
+    server: haa.dashuai.cyou
+    port: 45078
+    type: vmess
+    uuid: 19a4bcc3-3bd8-412a-b920-05417062b474
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1E8\U0001F1E6 加拿大 28"
+    server: haa.dashuai.cyou
+    port: 45064
+    type: vmess
+    uuid: 19a4bcc3-3bd8-412a-b920-05417062b474
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1F8\U0001F1EC 新加坡 17"
+    server: xdd.dashuai.cyou
+    port: 45055
+    type: vmess
+    uuid: 19a4bcc3-3bd8-412a-b920-05417062b474
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1E8\U0001F1E6 加拿大 31"
+    server: mla6.maliaojc.top
+    port: 58330
+    type: hysteria2
+    password: 593ec728-408f-49da-9c85-d6c2c2fa98a7
+    auth: 593ec728-408f-49da-9c85-d6c2c2fa98a7
+    sni: mla6.maliaojc.top
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1F8\U0001F1EC 新加坡 11"
+    server: haa.dashuai.cyou
+    port: 45054
+    type: vmess
+    uuid: e101c38a-672f-47de-a420-0c2df5b0902f
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1ED\U0001F1F0 香港家宽 02"
+    server: 4f7c7632-t63340-t7hjku-1rgxu.hkt.gotochinatown.net
+    port: 80
+    type: vmess
+    uuid: ea93064c-176c-11f0-885d-f23c91cfbbc9
+    alterId: 2
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: broadcastlv.chat.bilibili.com
+    udp: true
+  - name: "\U0001F1FA\U0001F1F8 美国 05"
+    server: xdd.dashuai.cyou
+    port: 45053
+    type: vmess
+    uuid: b703dfc9-ed3e-4cbe-b9fc-6aaff19ce2c0
+    alterId: 0
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1E8\U0001F1F3 台湾 01"
+    server: xdd.dashuai.cyou
+    port: 45077
+    type: vmess
+    uuid: 048c4bfe-d622-47d2-9f1d-39fe1cdb84e8
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1E6\U0001F1FA 澳大利亚 03"
+    server: haa.dashuai.cyou
+    port: 45062
+    type: vmess
+    uuid: e101c38a-672f-47de-a420-0c2df5b0902f
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+  - name: "\U0001F1ED\U0001F1F0 香港 37"
+    server: cdnfire.xiaomispeed.com
+    port: 21104
+    type: trojan
+    password: e4976559-623f-42f6-9566-f09209ad5ea0
+    sni: cdnfire.xiaomispeed.com
+    skip-cert-verify: true
+    udp: true
+  - name: "\U0001F1ED\U0001F1F0 香港 36"
+    server: cdnfire.xiaomispeed.com
+    port: 21101
+    type: trojan
+    password: e4976559-623f-42f6-9566-f09209ad5ea0
+    sni: cdnfire.xiaomispeed.com
+    skip-cert-verify: false
+    udp: true
+  - name: "\U0001F1ED\U0001F1F0 香港 18"
+    server: xdd.dashuai.cyou
+    port: 45051
+    type: vmess
+    uuid: 83636c0c-f315-4089-8bda-3e419fb054ed
+    alterId: 0
+    cipher: auto
+    tls: false
+    udp: true
+proxy-groups:
+  - name: "\U0001F680 节点选择"
+    type: select
+    proxies:
+      - ♻️ 自动选择
+      - "\U0001F1ED\U0001F1F0 香港节点"
+      - "\U0001F1E8\U0001F1F3 台湾节点"
+      - "\U0001F1F8\U0001F1EC 狮城节点"
+      - "\U0001F1EF\U0001F1F5 日本节点"
+      - "\U0001F1FA\U0001F1F2 美国节点"
+      - "\U0001F1F0\U0001F1F7 韩国节点"
+      - "\U0001F680 手动切换"
+      - DIRECT
+  - name: "\U0001F680 手动切换"
+    include-all: true
+    type: select
+  - name: ♻️ 自动选择
+    type: url-test
+    include-all: true
+    interval: 300
+    tolerance: 50
+  - name: "\U0001F4F2 电报消息"
+    type: select
+    proxies:
+      - "\U0001F680 节点选择"
+      - ♻️ 自动选择
+      - "\U0001F1F8\U0001F1EC 狮城节点"
+      - "\U0001F1ED\U0001F1F0 香港节点"
+      - "\U0001F1E8\U0001F1F3 台湾节点"
+      - "\U0001F1EF\U0001F1F5 日本节点"
+      - "\U0001F1FA\U0001F1F2 美国节点"
+      - "\U0001F1F0\U0001F1F7 韩国节点"
+      - "\U0001F680 手动切换"
+      - DIRECT
+  - name: "\U0001F4AC OpenAi"
+    type: select
+    proxies:
+      - "\U0001F680 节点选择"
+      - ♻️ 自动选择
+      - "\U0001F1F8\U0001F1EC 狮城节点"
+      - "\U0001F1ED\U0001F1F0 香港节点"
+      - "\U0001F1E8\U0001F1F3 台湾节点"
+      - "\U0001F1EF\U0001F1F5 日本节点"
+      - "\U0001F1FA\U0001F1F2 美国节点"
+      - "\U0001F1F0\U0001F1F7 韩国节点"
+      - "\U0001F680 手动切换"
+      - DIRECT
+  - name: "\U0001F4F9 油管视频"
+    type: select
+    proxies:
+      - "\U0001F680 节点选择"
+      - ♻️ 自动选择
+      - "\U0001F1F8\U0001F1EC 狮城节点"
+      - "\U0001F1ED\U0001F1F0 香港节点"
+      - "\U0001F1E8\U0001F1F3 台湾节点"
+      - "\U0001F1EF\U0001F1F5 日本节点"
+      - "\U0001F1FA\U0001F1F2 美国节点"
+      - "\U0001F1F0\U0001F1F7 韩国节点"
+      - "\U0001F680 手动切换"
+      - DIRECT
+  - name: "\U0001F3A5 奈飞视频"
+    type: select
+    proxies:
+      - "\U0001F680 节点选择"
+      - ♻️ 自动选择
+      - "\U0001F3A5 奈飞节点"
+      - "\U0001F1F8\U0001F1EC 狮城节点"
+      - "\U0001F1ED\U0001F1F0 香港节点"
+      - "\U0001F1E8\U0001F1F3 台湾节点"
+      - "\U0001F1EF\U0001F1F5 日本节点"
+      - "\U0001F1FA\U0001F1F2 美国节点"
+      - "\U0001F1F0\U0001F1F7 韩国节点"
+      - "\U0001F680 手动切换"
+      - DIRECT
+  - name: "\U0001F4FA 巴哈姆特"
+    type: select
+    proxies:
+      - "\U0001F1E8\U0001F1F3 台湾节点"
+      - "\U0001F680 节点选择"
+      - "\U0001F680 手动切换"
+      - DIRECT
+  - name: "\U0001F4FA 哔哩哔哩"
+    type: select
+    proxies:
+      - "\U0001F3AF 全球直连"
+      - "\U0001F1E8\U0001F1F3 台湾节点"
+      - "\U0001F1ED\U0001F1F0 香港节点"
+  - name: "\U0001F30D 国外媒体"
+    type: select
+    proxies:
+      - "\U0001F680 节点选择"
+      - ♻️ 自动选择
+      - "\U0001F1ED\U0001F1F0 香港节点"
+      - "\U0001F1E8\U0001F1F3 台湾节点"
+      - "\U0001F1F8\U0001F1EC 狮城节点"
+      - "\U0001F1EF\U0001F1F5 日本节点"
+      - "\U0001F1FA\U0001F1F2 美国节点"
+      - "\U0001F1F0\U0001F1F7 韩国节点"
+      - "\U0001F680 手动切换"
+      - DIRECT
+  - name: "\U0001F30F 国内媒体"
+    type: select
+    proxies:
+      - DIRECT
+      - "\U0001F1ED\U0001F1F0 香港节点"
+      - "\U0001F1E8\U0001F1F3 台湾节点"
+      - "\U0001F1F8\U0001F1EC 狮城节点"
+      - "\U0001F1EF\U0001F1F5 日本节点"
+      - "\U0001F680 手动切换"
+  - name: "\U0001F4E2 谷歌FCM"
+    type: select
+    proxies:
+      - DIRECT
+      - "\U0001F680 节点选择"
+      - "\U0001F1FA\U0001F1F2 美国节点"
+      - "\U0001F1ED\U0001F1F0 香港节点"
+      - "\U0001F1E8\U0001F1F3 台湾节点"
+      - "\U0001F1F8\U0001F1EC 狮城节点"
+      - "\U0001F1EF\U0001F1F5 日本节点"
+      - "\U0001F1F0\U0001F1F7 韩国节点"
+      - "\U0001F680 手动切换"
+  - name: Ⓜ️ 微软Bing
+    type: select
+    proxies:
+      - DIRECT
+      - "\U0001F680 节点选择"
+      - "\U0001F1FA\U0001F1F2 美国节点"
+      - "\U0001F1ED\U0001F1F0 香港节点"
+      - "\U0001F1E8\U0001F1F3 台湾节点"
+      - "\U0001F1F8\U0001F1EC 狮城节点"
+      - "\U0001F1EF\U0001F1F5 日本节点"
+      - "\U0001F1F0\U0001F1F7 韩国节点"
+      - "\U0001F680 手动切换"
+  - name: Ⓜ️ 微软云盘
+    type: select
+    proxies:
+      - DIRECT
+      - "\U0001F680 节点选择"
+      - "\U0001F1FA\U0001F1F2 美国节点"
+      - "\U0001F1ED\U0001F1F0 香港节点"
+      - "\U0001F1E8\U0001F1F3 台湾节点"
+      - "\U0001F1F8\U0001F1EC 狮城节点"
+      - "\U0001F1EF\U0001F1F5 日本节点"
+      - "\U0001F1F0\U0001F1F7 韩国节点"
+      - "\U0001F680 手动切换"
+  - name: Ⓜ️ 微软服务
+    type: select
+    proxies:
+      - "\U0001F680 节点选择"
+      - DIRECT
+      - "\U0001F1FA\U0001F1F2 美国节点"
+      - "\U0001F1ED\U0001F1F0 香港节点"
+      - "\U0001F1E8\U0001F1F3 台湾节点"
+      - "\U0001F1F8\U0001F1EC 狮城节点"
+      - "\U0001F1EF\U0001F1F5 日本节点"
+      - "\U0001F1F0\U0001F1F7 韩国节点"
+      - "\U0001F680 手动切换"
+  - name: "\U0001F34E 苹果服务"
+    type: select
+    proxies:
+      - DIRECT
+      - "\U0001F680 节点选择"
+      - "\U0001F1FA\U0001F1F2 美国节点"
+      - "\U0001F1ED\U0001F1F0 香港节点"
+      - "\U0001F1E8\U0001F1F3 台湾节点"
+      - "\U0001F1F8\U0001F1EC 狮城节点"
+      - "\U0001F1EF\U0001F1F5 日本节点"
+      - "\U0001F1F0\U0001F1F7 韩国节点"
+      - "\U0001F680 手动切换"
+  - name: "\U0001F3AE 游戏平台"
+    type: select
+    proxies:
+      - DIRECT
+      - "\U0001F680 节点选择"
+      - "\U0001F1FA\U0001F1F2 美国节点"
+      - "\U0001F1ED\U0001F1F0 香港节点"
+      - "\U0001F1E8\U0001F1F3 台湾节点"
+      - "\U0001F1F8\U0001F1EC 狮城节点"
+      - "\U0001F1EF\U0001F1F5 日本节点"
+      - "\U0001F1F0\U0001F1F7 韩国节点"
+      - "\U0001F680 手动切换"
+  - name: "\U0001F3B6 网易音乐"
+    type: select
+    include-all: true
+    filter: (?i)网易|音乐|NetEase|Music
+    proxies:
+      - DIRECT
+      - "\U0001F680 节点选择"
+      - ♻️ 自动选择
+  - name: "\U0001F3AF 全球直连"
+    type: select
+    proxies:
+      - DIRECT
+      - "\U0001F680 节点选择"
+      - ♻️ 自动选择
+  - name: "\U0001F6D1 广告拦截"
+    type: select
+    proxies:
+      - REJECT
+      - DIRECT
+  - name: "\U0001F343 应用净化"
+    type: select
+    proxies:
+      - REJECT
+      - DIRECT
+  - name: "\U0001F41F 漏网之鱼"
+    type: select
+    proxies:
+      - "\U0001F680 节点选择"
+      - ♻️ 自动选择
+      - DIRECT
+      - "\U0001F1ED\U0001F1F0 香港节点"
+      - "\U0001F1E8\U0001F1F3 台湾节点"
+      - "\U0001F1F8\U0001F1EC 狮城节点"
+      - "\U0001F1EF\U0001F1F5 日本节点"
+      - "\U0001F1FA\U0001F1F2 美国节点"
+      - "\U0001F1F0\U0001F1F7 韩国节点"
+      - "\U0001F680 手动切换"
+  - name: "\U0001F1ED\U0001F1F0 香港节点"
+    include-all: true
+    filter: (?i)港|HK|hk|Hong Kong|HongKong|hongkong
+    type: url-test
+    interval: 300
+    tolerance: 50
+  - name: "\U0001F1EF\U0001F1F5 日本节点"
+    include-all: true
+    filter: (?i)日本|川日|东京|大阪|泉日|埼玉|沪日|深日|JP|Japan
+    type: url-test
+    interval: 300
+    tolerance: 50
+  - name: "\U0001F1FA\U0001F1F2 美国节点"
+    include-all: true
+    filter: (?i)美|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|US|United States
+    type: url-test
+    interval: 300
+    tolerance: 50
+  - name: "\U0001F1E8\U0001F1F3 台湾节点"
+    include-all: true
+    filter: (?i)台|新北|彰化|TW|Taiwan
+    type: url-test
+    interval: 300
+    tolerance: 50
+  - name: "\U0001F1F8\U0001F1EC 狮城节点"
+    include-all: true
+    filter: (?i)新加坡|坡|狮城|SG|Singapore
+    type: url-test
+    interval: 300
+    tolerance: 50
+  - name: "\U0001F1F0\U0001F1F7 韩国节点"
+    include-all: true
+    filter: (?i)KR|Korea|KOR|首尔|韩|韓
+    type: url-test
+    interval: 300
+    tolerance: 50
+  - name: "\U0001F3A5 奈飞节点"
+    include-all: true
+    filter: (?i)NF|奈飞|解锁|Netflix|NETFLIX|Media
+    type: select
+rule-providers:
+  LocalAreaNetwork:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/LocalAreaNetwork.list
+    path: ./ruleset/LocalAreaNetwork.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  UnBan:
+    url: 'https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/UnBan.list'
+    path: ./ruleset/UnBan.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  BanAD:
+    url: 'https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/BanAD.list'
+    path: ./ruleset/BanAD.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  BanProgramAD:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/BanProgramAD.list
+    path: ./ruleset/BanProgramAD.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  GoogleFCM:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/GoogleFCM.list
+    path: ./ruleset/GoogleFCM.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  GoogleCN:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/GoogleCN.list
+    path: ./ruleset/GoogleCN.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  SteamCN:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/SteamCN.list
+    path: ./ruleset/SteamCN.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  Bing:
+    url: 'https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Bing.list'
+    path: ./ruleset/Bing.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  OneDrive:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/OneDrive.list
+    path: ./ruleset/OneDrive.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  Microsoft:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Microsoft.list
+    path: ./ruleset/Microsoft.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  Apple:
+    url: 'https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Apple.list'
+    path: ./ruleset/Apple.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  Telegram:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Telegram.list
+    path: ./ruleset/Telegram.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  OpenAi:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/OpenAi.list
+    path: ./ruleset/OpenAi.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  NetEaseMusic:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/NetEaseMusic.list
+    path: ./ruleset/NetEaseMusic.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  Epic:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/Epic.list
+    path: ./ruleset/Epic.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  Origin:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/Origin.list
+    path: ./ruleset/Origin.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  Sony:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/Sony.list
+    path: ./ruleset/Sony.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  Steam:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/Steam.list
+    path: ./ruleset/Steam.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  Nintendo:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/Nintendo.list
+    path: ./ruleset/Nintendo.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  YouTube:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/YouTube.list
+    path: ./ruleset/YouTube.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  Netflix:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/Netflix.list
+    path: ./ruleset/Netflix.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  Bahamut:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/Bahamut.list
+    path: ./ruleset/Bahamut.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  BilibiliHMT:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/BilibiliHMT.list
+    path: ./ruleset/BilibiliHMT.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  Bilibili:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/Bilibili.list
+    path: ./ruleset/Bilibili.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  ChinaMedia:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/ChinaMedia.list
+    path: ./ruleset/ChinaMedia.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  ProxyMedia:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/ProxyMedia.list
+    path: ./ruleset/ProxyMedia.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  ProxyGFWlist:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/ProxyGFWlist.list
+    path: ./ruleset/ProxyGFWlist.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  ChinaDomain:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/ChinaDomain.list
+    path: ./ruleset/ChinaDomain.list
+    behavior: domain
+    interval: 86400
+    format: text
+    type: http
+  ChinaCompanyIp:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/ChinaCompanyIp.list
+    path: ./ruleset/ChinaCompanyIp.list
+    behavior: ipcidr
+    interval: 86400
+    format: text
+    type: http
+  Download:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Download.list
+    path: ./ruleset/Download.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+rules:
+  - "RULE-SET,LocalAreaNetwork,\U0001F3AF 全球直连"
+  - "RULE-SET,UnBan,\U0001F3AF 全球直连"
+  - "RULE-SET,BanAD,\U0001F6D1 广告拦截"
+  - "RULE-SET,BanProgramAD,\U0001F343 应用净化"
+  - "RULE-SET,GoogleFCM,\U0001F4E2 谷歌FCM"
+  - "RULE-SET,GoogleCN,\U0001F3AF 全球直连"
+  - "RULE-SET,SteamCN,\U0001F3AF 全球直连"
+  - 'RULE-SET,Bing,Ⓜ️ 微软Bing'
+  - 'RULE-SET,OneDrive,Ⓜ️ 微软云盘'
+  - 'RULE-SET,Microsoft,Ⓜ️ 微软服务'
+  - "RULE-SET,Apple,\U0001F34E 苹果服务"
+  - "RULE-SET,Telegram,\U0001F4F2 电报消息"
+  - "RULE-SET,OpenAi,\U0001F4AC OpenAi"
+  - "RULE-SET,NetEaseMusic,\U0001F3B6 网易音乐"
+  - "RULE-SET,Epic,\U0001F3AE 游戏平台"
+  - "RULE-SET,Origin,\U0001F3AE 游戏平台"
+  - "RULE-SET,Sony,\U0001F3AE 游戏平台"
+  - "RULE-SET,Steam,\U0001F3AE 游戏平台"
+  - "RULE-SET,Nintendo,\U0001F3AE 游戏平台"
+  - "RULE-SET,YouTube,\U0001F4F9 油管视频"
+  - "RULE-SET,Netflix,\U0001F3A5 奈飞视频"
+  - "RULE-SET,Bahamut,\U0001F4FA 巴哈姆特"
+  - "RULE-SET,BilibiliHMT,\U0001F4FA 哔哩哔哩"
+  - "RULE-SET,Bilibili,\U0001F4FA 哔哩哔哩"
+  - "RULE-SET,ChinaMedia,\U0001F30F 国内媒体"
+  - "RULE-SET,ProxyMedia,\U0001F30D 国外媒体"
+  - "RULE-SET,ProxyGFWlist,\U0001F680 节点选择"
+  - "RULE-SET,ChinaDomain,\U0001F3AF 全球直连"
+  - "RULE-SET,ChinaCompanyIp,\U0001F3AF 全球直连"
+  - "RULE-SET,Download,\U0001F3AF 全球直连"
+  - "GEOIP,CN,\U0001F3AF 全球直连"
+  - "MATCH,\U0001F41F 漏网之鱼"

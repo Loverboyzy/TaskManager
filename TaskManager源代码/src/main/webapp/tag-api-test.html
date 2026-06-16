@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>标签API测试</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .test-section { margin-bottom: 30px; border: 1px solid #ddd; padding: 15px; border-radius: 5px; }
+        button { padding: 10px 15px; margin: 5px; cursor: pointer; background: #007bff; color: white; border: none; border-radius: 3px; }
+        button:hover { background: #0056b3; }
+        .result { margin-top: 10px; padding: 10px; background: #f8f9fa; border-radius: 3px; white-space: pre-wrap; font-family: monospace; }
+        .success { background: #d4edda; color: #155724; }
+        .error { background: #f8d7da; color: #721c24; }
+        input { padding: 8px; margin: 5px; border: 1px solid #ddd; border-radius: 3px; }
+    </style>
+</head>
+<body>
+    <h1>标签管理API测试工具</h1>
+
+    <div class="test-section">
+        <h3>1. 获取标签列表 (GET /tag/list)</h3>
+        <button onclick="testListTags()">测试获取标签列表</button>
+        <div id="listResult" class="result"></div>
+    </div>
+
+    <div class="test-section">
+        <h3>2. 创建标签 (POST /tag/create)</h3>
+        <input type="text" id="createName" placeholder="标签名称" value="测试标签">
+        <input type="text" id="createColor" placeholder="颜色" value="#e74c3c">
+        <button onclick="testCreateTag()">测试创建标签</button>
+        <div id="createResult" class="result"></div>
+    </div>
+
+    <div class="test-section">
+        <h3>3. 更新标签 (POST /tag/update)</h3>
+        <input type="number" id="updateId" placeholder="标签ID" value="1">
+        <input type="text" id="updateName" placeholder="新名称" value="更新后的标签">
+        <input type="text" id="updateColor" placeholder="新颜色" value="#3498db">
+        <button onclick="testUpdateTag()">测试更新标签</button>
+        <div id="updateResult" class="result"></div>
+    </div>
+
+    <div class="test-section">
+        <h3>4. 删除标签 (POST /tag/delete)</h3>
+        <input type="number" id="deleteId" placeholder="标签ID" value="1">
+        <button onclick="testDeleteTag()">测试删除标签</button>
+        <div id="deleteResult" class="result"></div>
+    </div>
+
+    <script>
+        const baseUrl = '/TaskManager/tag';
+
+        async function testListTags() {
+            const resultDiv = document.getElementById('listResult');
+            resultDiv.textContent = '请求中...';
+            resultDiv.className = 'result';
+
+            try {
+                const response = await fetch(baseUrl + '/list', {
+                    method: 'GET',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    }
+                });
+
+                const result = await response.json();
+                resultDiv.textContent = JSON.stringify(result, null, 2);
+                resultDiv.className = 'result ' + (result.success ? 'success' : 'error');
+            } catch (error) {
+                resultDiv.textContent = '错误: ' + error.message;
+                resultDiv.className = 'result error';
+            }
+        }
+
+        async function testCreateTag() {
+            const resultDiv = document.getElementById('createResult');
+            resultDiv.textContent = '请求中...';
+            resultDiv.className = 'result';
+
+            const name = document.getElementById('createName').value;
+            const color = document.getElementById('createColor').value;
+
+            try {
+                const formData = new FormData();
+                formData.append('tagName', name);
+                formData.append('color', color);
+
+                const response = await fetch(baseUrl + '/create', {
+                    method: 'POST',
+                    body: formData
+                });
+
+                const result = await response.json();
+                resultDiv.textContent = JSON.stringify(result, null, 2);
+                resultDiv.className = 'result ' + (result.success ? 'success' : 'error');
+            } catch (error) {
+                resultDiv.textContent = '错误: ' + error.message;
+                resultDiv.className = 'result error';
+            }
+        }
+
+        async function testUpdateTag() {
+            const resultDiv = document.getElementById('updateResult');
+            resultDiv.textContent = '请求中...';
+            resultDiv.className = 'result';
+
+            const id = document.getElementById('updateId').value;
+            const name = document.getElementById('updateName').value;
+            const color = document.getElementById('updateColor').value;
+
+            try {
+                const formData = new FormData();
+                formData.append('tagId', id);
+                formData.append('tagName', name);
+                formData.append('color', color);
+
+                const response = await fetch(baseUrl + '/update', {
+                    method: 'POST',
+                    body: formData
+                });
+
+                const result = await response.json();
+                resultDiv.textContent = JSON.stringify(result, null, 2);
+                resultDiv.className = 'result ' + (result.success ? 'success' : 'error');
+            } catch (error) {
+                resultDiv.textContent = '错误: ' + error.message;
+                resultDiv.className = 'result error';
+            }
+        }
+
+        async function testDeleteTag() {
+            const resultDiv = document.getElementById('deleteResult');
+            resultDiv.textContent = '请求中...';
+            resultDiv.className = 'result';
+
+            const id = document.getElementById('deleteId').value;
+
+            try {
+                const formData = new FormData();
+                formData.append('tagId', id);
+
+                const response = await fetch(baseUrl + '/delete', {
+                    method: 'POST',
+                    body: formData
+                });
+
+                const result = await response.json();
+                resultDiv.textContent = JSON.stringify(result, null, 2);
+                resultDiv.className = 'result ' + (result.success ? 'success' : 'error');
+            } catch (error) {
+                resultDiv.textContent = '错误: ' + error.message;
+                resultDiv.className = 'result error';
+            }
+        }
+
+        // 页面加载时自动测试列表接口
+        window.onload = function() {
+            testListTags();
+        };
+    </script>
+</body>
+</html>

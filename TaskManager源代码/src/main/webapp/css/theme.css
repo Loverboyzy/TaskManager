@@ -1,0 +1,372 @@
+/**
+ * 深色模式样式
+ * 使用CSS变量实现主题切换
+ */
+
+/* 默认浅色主题变量 */
+:root {
+    /* 主色调 */
+    --primary-color: #667eea;
+    --primary-hover: #5568d3;
+    --primary-light: #e0e7ff;
+
+    /* 成功/警告/危险色 */
+    --success-color: #10b981;
+    --warning-color: #f59e0b;
+    --danger-color: #ef4444;
+    --info-color: #3b82f6;
+
+    /* 背景色 */
+    --bg-color: #ffffff;
+    --bg-secondary: #f9fafb;
+    --bg-tertiary: #f3f4f6;
+
+    /* 文字色 */
+    --text-primary: #1f2937;
+    --text-secondary: #6b7280;
+    --text-tertiary: #9ca3af;
+
+    /* 边框色 */
+    --border-color: #e5e7eb;
+    --border-hover: #d1d5db;
+
+    /* 卡片和容器 */
+    --card-bg: #ffffff;
+    --card-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+    --card-shadow-hover: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+
+    /* 输入框 */
+    --input-bg: #ffffff;
+    --input-border: #d1d5db;
+    --input-focus: #667eea;
+
+    /* 导航栏 */
+    --nav-bg: #ffffff;
+    --nav-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+
+    /* 优先级颜色（浅色主题） */
+    --priority-high: #fecaca;
+    --priority-medium: #fde68a;
+    --priority-low: #d1fae5;
+
+    /* 状态颜色（浅色主题） */
+    --status-pending: #dbeafe;
+    --status-in-progress: #fef3c7;
+    --status-completed: #d1fae5;
+}
+
+/* 深色主题变量 */
+[data-theme="dark"] {
+    /* 主色调（深色主题稍微亮一些） */
+    --primary-color: #818cf8;
+    --primary-hover: #a5b4fc;
+    --primary-light: #312e81;
+
+    /* 成功/警告/危险色（深色主题稍微柔和） */
+    --success-color: #34d399;
+    --warning-color: #fbbf24;
+    --danger-color: #f87171;
+    --info-color: #60a5fa;
+
+    /* 背景色 */
+    --bg-color: #1a1a1a;
+    --bg-secondary: #2d2d2d;
+    --bg-tertiary: #3a3a3a;
+
+    /* 文字色 */
+    --text-primary: #e5e5e5;
+    --text-secondary: #a3a3a3;
+    --text-tertiary: #737373;
+
+    /* 边框色 */
+    --border-color: #404040;
+    --border-hover: #525252;
+
+    /* 卡片和容器 */
+    --card-bg: #262626;
+    --card-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.3), 0 1px 2px 0 rgba(0, 0, 0, 0.2);
+    --card-shadow-hover: 0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -2px rgba(0, 0, 0, 0.3);
+
+    /* 输入框 */
+    --input-bg: #1f1f1f;
+    --input-border: #404040;
+    --input-focus: #818cf8;
+
+    /* 导航栏 */
+    --nav-bg: #1f1f1f;
+    --nav-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+
+    /* 优先级颜色（深色主题） */
+    --priority-high: #7f1d1d;
+    --priority-medium: #78350f;
+    --priority-low: #064e3b;
+
+    /* 状态颜色（深色主题） */
+    --status-pending: #1e3a8a;
+    --status-in-progress: #78350f;
+    --status-completed: #064e3b;
+}
+
+/* 应用主题变量到全局元素 */
+body {
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* 导航栏 */
+.navbar, .topnav {
+    background-color: var(--nav-bg);
+    box-shadow: var(--nav-shadow);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.navbar a, .topnav a {
+    color: var(--text-primary);
+}
+
+.navbar a:hover, .topnav a:hover {
+    color: var(--primary-color);
+}
+
+/* 卡片 */
+.card {
+    background-color: var(--card-bg);
+    box-shadow: var(--card-shadow);
+    border: 1px solid var(--border-color);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: var(--card-shadow-hover);
+}
+
+/* 输入框和表单元素 */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+input[type="datetime-local"],
+input[type="number"],
+input[type="search"],
+textarea,
+select {
+    background-color: var(--input-bg);
+    color: var(--text-primary);
+    border-color: var(--input-border);
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: var(--input-focus);
+    box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.1);
+}
+
+[data-theme="dark"] input:focus,
+[data-theme="dark"] textarea:focus,
+[data-theme="dark"] select:focus {
+    box-shadow: 0 0 0 2px rgba(129, 140, 248, 0.2);
+}
+
+/* 按钮 */
+.btn-primary {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+}
+
+.btn-success {
+    background-color: var(--success-color);
+}
+
+.btn-warning {
+    background-color: var(--warning-color);
+}
+
+.btn-danger {
+    background-color: var(--danger-color);
+}
+
+/* 表格 */
+table {
+    background-color: var(--card-bg);
+    color: var(--text-primary);
+}
+
+table thead {
+    background-color: var(--bg-tertiary);
+    color: var(--text-primary);
+}
+
+table tbody tr {
+    border-bottom: 1px solid var(--border-color);
+}
+
+table tbody tr:hover {
+    background-color: var(--bg-secondary);
+}
+
+/* 优先级标签 */
+.priority-high {
+    background-color: var(--priority-high);
+    color: var(--text-primary);
+}
+
+.priority-medium {
+    background-color: var(--priority-medium);
+    color: var(--text-primary);
+}
+
+.priority-low {
+    background-color: var(--priority-low);
+    color: var(--text-primary);
+}
+
+/* 状态标签 */
+.status-pending {
+    background-color: var(--status-pending);
+    color: var(--text-primary);
+}
+
+.status-in-progress {
+    background-color: var(--status-in-progress);
+    color: var(--text-primary);
+}
+
+.status-completed {
+    background-color: var(--status-completed);
+    color: var(--text-primary);
+}
+
+/* 侧边栏 */
+.sidebar {
+    background-color: var(--card-bg);
+    border-right: 1px solid var(--border-color);
+}
+
+.sidebar a {
+    color: var(--text-secondary);
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background-color: var(--bg-secondary);
+    color: var(--primary-color);
+}
+
+/* 模态框 */
+.modal-content {
+    background-color: var(--card-bg);
+    color: var(--text-primary);
+}
+
+.modal-header {
+    border-bottom: 1px solid var(--border-color);
+}
+
+.modal-footer {
+    border-top: 1px solid var(--border-color);
+}
+
+/* 下拉菜单 */
+.dropdown-menu {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    box-shadow: var(--card-shadow);
+}
+
+.dropdown-item {
+    color: var(--text-primary);
+}
+
+.dropdown-item:hover {
+    background-color: var(--bg-secondary);
+}
+
+/* Toast通知在深色模式下的样式 */
+[data-theme="dark"] .toast {
+    background-color: var(--card-bg);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+}
+
+/* 链接颜色 */
+a {
+    color: var(--primary-color);
+}
+
+a:hover {
+    color: var(--primary-hover);
+}
+
+/* 主题切换按钮 */
+.theme-toggle {
+    background: transparent;
+    border: 1px solid var(--border-color);
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+    background-color: var(--bg-secondary);
+    border-color: var(--primary-color);
+    transform: rotate(15deg);
+}
+
+.theme-icon {
+    font-size: 18px;
+    line-height: 1;
+}
+
+/* 平滑过渡动画 */
+* {
+    transition-property: background-color, border-color, color, box-shadow;
+    transition-duration: 0.3s;
+    transition-timing-function: ease;
+}
+
+/* 防止图片在深色模式下过亮 */
+[data-theme="dark"] img {
+    opacity: 0.9;
+}
+
+[data-theme="dark"] img:hover {
+    opacity: 1;
+}
+
+/* 代码块在深色模式下的样式 */
+[data-theme="dark"] pre,
+[data-theme="dark"] code {
+    background-color: var(--bg-tertiary);
+    color: #10b981;
+}
+
+/* 滚动条样式（深色模式） */
+[data-theme="dark"] ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-track {
+    background: var(--bg-secondary);
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb {
+    background: var(--border-color);
+    border-radius: 4px;
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
+    background: var(--border-hover);
+}

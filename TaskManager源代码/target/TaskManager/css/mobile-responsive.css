@@ -1,0 +1,570 @@
+/* ============================================
+   移动端增强响应式设计
+   针对移动设备的特别优化
+   ============================================ */
+
+/* 超小屏手机设备 (Small Mobile) - < 480px */
+@media screen and (max-width: 480px) {
+    /* 全局字体和间距调整 */
+    body {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    /* 导航栏增强 */
+    .navbar {
+        padding: 8px 0;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .navbar-brand h1 {
+        font-size: 16px;
+        max-width: 200px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .mobile-menu-btn {
+        display: block;
+        position: fixed;
+        right: 15px;
+        top: 15px;
+        font-size: 20px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 8px;
+        border-radius: 4px;
+        z-index: 1001;
+        transition: background 0.3s;
+    }
+
+    .mobile-menu-btn:hover {
+        background: rgba(0,0,0,0.1);
+    }
+
+    .mobile-menu-btn:active {
+        background: rgba(0,0,0,0.2);
+    }
+
+    /* 移动端菜单增强 */
+    .navbar-menu {
+        background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 100%);
+        padding-top: 20px;
+    }
+
+    .navbar-item {
+        font-size: 16px;
+        padding: 15px;
+        margin: 3px 0;
+        border-radius: 8px;
+        transition: all 0.3s;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .navbar-item i {
+        width: 20px;
+        text-align: center;
+    }
+
+    .unread-badge {
+        position: absolute;
+        top: 8px;
+        right: 8px;
+        min-width: 18px;
+        height: 18px;
+        font-size: 11px;
+        padding: 2px 4px;
+    }
+
+    /* 容器调整 */
+    .container {
+        padding: 10px 8px;
+        max-width: 100%;
+    }
+
+    /* 标题调整 */
+    h1 { font-size: 22px; margin-bottom: 15px; }
+    h2 { font-size: 18px; margin-bottom: 12px; }
+    h3 { font-size: 16px; margin-bottom: 10px; }
+
+    /* 按钮优化 */
+    .btn {
+        padding: 12px 16px;
+        font-size: 14px;
+        border-radius: 8px;
+        min-height: 44px; /* 触摸友好的最小高度 */
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        transition: all 0.3s;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .btn:active {
+        transform: translateY(1px);
+        box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+    }
+
+    .btn-sm {
+        padding: 8px 12px;
+        font-size: 13px;
+        min-height: 36px;
+    }
+
+    /* 表格 - 卡片式布局增强 */
+    .tasks-table, .users-table {
+        display: block;
+        background: transparent;
+    }
+
+    .tasks-table thead, .users-table thead {
+        display: none;
+    }
+
+    .tasks-table tbody, .tasks-table tr, .tasks-table td,
+    .users-table tbody, .users-table tr, .users-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .tasks-table tr, .users-table tr {
+        margin-bottom: 20px;
+        border: 1px solid var(--border-color);
+        border-radius: 12px;
+        padding: 16px;
+        background: var(--card-bg);
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .tasks-table tr:active, .users-table tr:active {
+        transform: scale(0.98);
+        box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    }
+
+    .tasks-table td, .users-table td {
+        padding: 10px 0;
+        border-bottom: none;
+        text-align: left;
+        position: relative;
+        padding-left: 100px;
+        min-height: 20px;
+    }
+
+    .tasks-table td:last-child, .users-table td:last-child {
+        padding-bottom: 0;
+    }
+
+    .tasks-table td:before, .users-table td:before {
+        content: attr(data-label);
+        position: absolute;
+        left: 0;
+        width: 90px;
+        padding-right: 10px;
+        font-weight: 600;
+        color: var(--text-secondary);
+        font-size: 13px;
+        top: 10px;
+    }
+
+    /* 表单优化 */
+    .form-group {
+        margin-bottom: 20px;
+    }
+
+    .form-group label {
+        font-weight: 600;
+        margin-bottom: 8px;
+        display: block;
+        font-size: 14px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid var(--border-color);
+        border-radius: 8px;
+        font-size: 16px; /* 防止iOS缩放 */
+        transition: all 0.3s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+        outline: none;
+        border-color: var(--primary-color);
+        box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+    }
+
+    /* 卡片布局 */
+    .stats-cards, .stats-overview {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .stat-card {
+        padding: 16px;
+        border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .stat-card:active {
+        transform: scale(0.98);
+        box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    }
+
+    /* 模态框优化 */
+    .modal {
+        padding: 0;
+    }
+
+    .modal-content {
+        width: 100%;
+        max-width: none;
+        min-height: 100vh;
+        border-radius: 0;
+        margin: 0;
+        box-shadow: none;
+        animation: slideUp 0.3s ease-out;
+    }
+
+    @keyframes slideUp {
+        from {
+            transform: translateY(100%);
+        }
+        to {
+            transform: translateY(0);
+        }
+    }
+
+    .modal-header {
+        padding: 20px 20px 15px;
+        border-bottom: 1px solid var(--border-color);
+        position: sticky;
+        top: 0;
+        background: var(--bg-primary);
+        z-index: 10;
+    }
+
+    .modal-header h3 {
+        font-size: 18px;
+        margin: 0;
+    }
+
+    .close-btn {
+        font-size: 24px;
+        padding: 8px;
+        min-width: 40px;
+        min-height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .modal-body {
+        padding: 20px;
+        max-height: calc(100vh - 140px);
+        overflow-y: auto;
+    }
+
+    .modal-footer {
+        padding: 15px 20px 20px;
+        border-top: 1px solid var(--border-color);
+        position: sticky;
+        bottom: 0;
+        background: var(--bg-primary);
+    }
+
+    /* 看板视图优化 */
+    .kanban-board {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        padding: 0;
+    }
+
+    .kanban-column {
+        min-width: 100%;
+        background: var(--bg-secondary);
+        border-radius: 12px;
+        padding: 12px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+
+    .kanban-card {
+        border-radius: 8px;
+        margin-bottom: 12px;
+        padding: 12px;
+        font-size: 14px;
+        line-height: 1.4;
+        transition: transform 0.2s, box-shadow 0.2s;
+        cursor: pointer;
+    }
+
+    .kanban-card:active {
+        transform: scale(0.98);
+        box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    }
+
+    /* 任务标签优化 */
+    .task-tag {
+        font-size: 11px;
+        padding: 3px 8px;
+        border-radius: 12px;
+        margin: 2px 4px 2px 0;
+        display: inline-block;
+        line-height: 1.2;
+        white-space: nowrap;
+        max-width: 100px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    /* 标签页面优化 */
+    .tag-item {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .tag-info {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .tag-actions {
+        display: flex;
+        gap: 8px;
+    }
+
+    .tag-btn {
+        flex: 1;
+        padding: 10px;
+        min-height: 40px;
+    }
+
+    /* 搜索和筛选优化 */
+    .filter-bar {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .filter-group {
+        width: 100%;
+    }
+
+    .filter-select,
+    .search-input {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid var(--border-color);
+        border-radius: 8px;
+        font-size: 16px; /* 防止iOS缩放 */
+    }
+
+    /* 批量操作优化 */
+    .batch-actions {
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+    }
+
+    .batch-actions select,
+    .batch-actions button {
+        width: 100%;
+    }
+
+    /* 统计图表优化 */
+    .chart-container {
+        padding: 15px;
+        background: var(--card-bg);
+        border-radius: 12px;
+        margin-bottom: 16px;
+    }
+
+    .chart-container canvas {
+        max-width: 100%;
+        height: 250px !important;
+    }
+
+    /* 附件列表优化 */
+    .attachments-list {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .attachment-item {
+        padding: 12px;
+        border: 1px solid var(--border-color);
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        transition: background 0.2s;
+    }
+
+    .attachment-item:active {
+        background: var(--bg-secondary);
+    }
+
+    /* 评论优化 */
+    .comment-item {
+        padding: 12px;
+        border-bottom: 1px solid var(--border-color);
+        margin-bottom: 8px;
+    }
+
+    .comment-textarea {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid var(--border-color);
+        border-radius: 8px;
+        font-size: 16px;
+        min-height: 80px;
+        resize: vertical;
+    }
+
+    /* 浮动按钮优化 */
+    .fab {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+        background: var(--primary-color);
+        color: white;
+        border: none;
+        font-size: 24px;
+        cursor: pointer;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        transition: all 0.3s;
+        z-index: 100;
+    }
+
+    .fab:active {
+        transform: scale(0.95);
+        box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    /* 触摸优化 */
+    .clickable,
+    .task-title-cell,
+    .kanban-card,
+    .stat-card,
+    .tag-item {
+        -webkit-tap-highlight-color: transparent;
+        touch-action: manipulation;
+    }
+
+    /* 滚动优化 */
+    ::-webkit-scrollbar {
+        width: 4px;
+        height: 4px;
+    }
+
+    ::-webkit-scrollbar-track {
+        background: var(--bg-secondary);
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background: var(--text-secondary);
+        border-radius: 2px;
+    }
+
+    ::-webkit-scrollbar-thumb:active {
+        background: var(--text-primary);
+    }
+
+    /* 安全区域适配 */
+    @supports (padding: max(0px)) {
+        .container {
+            padding-left: max(10px, env(safe-area-inset-left));
+            padding-right: max(10px, env(safe-area-inset-right));
+        }
+
+        .navbar {
+            padding-left: max(15px, env(safe-area-inset-left));
+            padding-right: max(15px, env(safe-area-inset-right));
+        }
+
+        .modal-content {
+            padding-left: max(20px, env(safe-area-inset-left));
+            padding-right: max(20px, env(safe-area-inset-right));
+        }
+
+        .fab {
+            bottom: max(20px, env(safe-area-inset-bottom));
+            right: max(20px, env(safe-area-inset-right));
+        }
+    }
+
+    /* 横屏优化 */
+    @media screen and (max-height: 500px) and (orientation: landscape) {
+        .modal-content {
+            min-height: auto;
+            max-height: 90vh;
+            margin: 5vh auto;
+            border-radius: 12px;
+        }
+
+        .modal-header {
+            position: static;
+        }
+
+        .modal-footer {
+            position: static;
+        }
+    }
+}
+
+/* 工具类 */
+.mobile-only { display: none !important; }
+.mobile-hidden { display: block !important; }
+
+@media screen and (max-width: 480px) {
+    .mobile-only { display: block !important; }
+    .mobile-hidden { display: none !important; }
+}
+
+/* 可访问性增强 */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* 暗色模式下的特殊处理 */
+@media (prefers-color-scheme: dark) and (max-width: 480px) {
+    .navbar-menu {
+        background: linear-gradient(180deg, #2c3e50 0%, #34495e 100%);
+    }
+
+    .modal-content {
+        background: #2c3e50;
+        color: #ecf0f1;
+    }
+
+    .kanban-column {
+        background: #34495e;
+    }
+
+    .tasks-table tr, .users-table tr {
+        background: #34495e;
+        border-color: #4a5f7a;
+    }
+}

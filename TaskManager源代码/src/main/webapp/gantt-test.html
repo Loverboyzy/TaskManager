@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>甘特图测试页面 - ECharts版本</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+        .status {
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        .status.success {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        .status.error {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+        .gantt-container {
+            margin-top: 20px;
+            height: 500px;
+        }
+        .info {
+            background-color: #e7f3ff;
+            padding: 15px;
+            border-left: 4px solid #2196F3;
+            margin-bottom: 20px;
+        }
+        .info h3 {
+            margin-top: 0;
+            color: #1976D2;
+        }
+        .info ul {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+        .info li {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📊 甘特图功能测试 - ECharts版本</h1>
+
+        <div class="info">
+            <h3>测试说明</h3>
+            <ul>
+                <li>此页面用于测试ECharts甘特图是否正确加载</li>
+                <li>如果看到绿色成功消息，说明库加载正常</li>
+                <li>如果看到红色错误消息，说明库加载失败</li>
+                <li>下方应该显示一个包含测试数据的甘特图</li>
+            </ul>
+        </div>
+
+        <div id="status" class="status">
+            正在检查 ECharts 库...
+        </div>
+
+        <div id="ganttChart" class="gantt-container"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js" charset="UTF-8"></script>
+    <script>
+        // 测试数据
+        const testTasks = [
+            {
+                id: '1',
+                name: '项目启动',
+                start: '2025-12-01',
+                end: '2025-12-03',
+                priority: 'high',
+                status: 'completed'
+            },
+            {
+                id: '2',
+                name: '需求分析',
+                start: '2025-12-04',
+                end: '2025-12-10',
+                priority: 'high',
+                status: 'completed'
+            },
+            {
+                id: '3',
+                name: '系统设计',
+                start: '2025-12-11',
+                end: '2025-12-20',
+                priority: 'medium',
+                status: 'in_progress'
+            },
+            {
+                id: '4',
+                name: '编码实现',
+                start: '2025-12-21',
+                end: '2026-01-15',
+                priority: 'medium',
+                status: 'pending'
+            },
+            {
+                id: '5',
+                name: '测试验收',
+                start: '2026-01-16',
+                end: '2026-01-25',
+                priority: 'high',
+                status: 'pending'
+            }
+        ];
+
+        // 检查ECharts库是否加载
+        function checkEChartsLibrary() {
+            const statusDiv = document.getElementById('status');
+
+            if (typeof echarts === 'undefined') {
+                statusDiv.className = 'status error';
+                statusDiv.innerHTML = '❌ ECharts 库加载失败！<br>请检查：<br>1. 网络连接是否正常<br>2. CDN地址是否可访问<br>3. 浏览器控制台是否有错误信息';
+                return false;
+            } else {
+                statusDiv.className = 'status success';
+                statusDiv.innerHTML = '✅ ECharts 库加载成功！<br>库版本: ' + (echarts.version || '未知');
+                return true;
+            }
+        }
+
+        // 渲染测试甘特图
+        function renderTestGantt() {
+            const ganttContainer = document.getElementById('ganttChart');
+
+            try {
+                console.log('开始创建ECharts测试甘特图...');
+                console.log('echarts 构造函数:', typeof echarts);
+
+                // 初始化ECharts实例
+                const chart = echarts.init(ganttContainer);
+
+                // 获取优先级颜色
+                const priorityColors = {
+                    'high': '#e74c3c',   // 红色
+                    'medium': '#f39c12', // 橙色
+                    'low': '#3498db'     // 蓝色
+                };
+
+                // 构建甘特图数据
+                const ganttData = testTasks.map((task, index) => ({
+                    name: task.name,
+                    value: [
+                        index, // 类别索引
+                        new Date(task.start).getTime(), // 开始时间
+                        new Date(task.end).getTime(),   // 结束时间
+                        1 // 持续天数（单位）
+                    ],
+                    itemStyle: {
+                        color: priorityColors[task.priority] || '#3498db'
+                    },
+                    priority: task.priority,
+                    status: task.status,
+                    startDate: task.start,
+                    endDate: task.end
+                }));
+
+                const categories = testTasks.map(task => task.name);
+
+                const option = {
+                    title: {
+                        text: 'ECharts甘特图测试',
+                        left: 'center',
+                        textStyle: {
+                            fontSize: 18,
+                            fontWeight: 'bold'
+                        }
+                    },
+                    tooltip: {
+                        trigger: 'item',
+                        formatter: function(params) {
+                            const data = params.data;
+                            if (data && data.priority) {
+                                // 使用自定义日期格式化，避免locale兼容性问题
+                                const formatDate = function(dateStr) {
+                                    const date = new Date(dateStr);
+                                    const year = date.getFullYear();
+                                    const month = String(date.getMonth() + 1).padStart(2, '0');
+                                    const day = String(date.getDate()).padStart(2, '0');
+                                    return year + '-' + month + '-' + day;
+                                };
+                                const start = formatDate(data.startDate);
+                                const end = formatDate(data.endDate);
+                                const statusText = data.status === 'completed' ? '已完成' :
+                                                 data.status === 'in_progress' ? '进行中' : '未开始';
+                                const priorityText = data.priority === 'high' ? '高' :
+                                                   data.priority === 'medium' ? '中' : '低';
+                                return `
+                                    <div style="padding: 10px; min-width: 200px;">
+                                        <h4 style="margin: 0 0 10px 0; color: #333;">${data.name}</h4>
+                                        <p style="margin: 5px 0;"><strong>状态:</strong> ${statusText}</p>
+                                        <p style="margin: 5px 0;"><strong>优先级:</strong> ${priorityText}</p>
+                                        <p style="margin: 5px 0;"><strong>开始:</strong> ${start}</p>
+                                        <p style="margin: 5px 0;"><strong>结束:</strong> ${end}</p>
+                                    </div>
+                                `;
+                            }
+                            return params.name;
+                        }
+                    },
+                    grid: {
+                        left: '12%',
+                        right: '5%',
+                        top: '15%',
+                        bottom: '5%'
+                    },
+                    xAxis: {
+                        type: 'time',
+                        axisLabel: {
+                            formatter: function(value) {
+                                const date = new Date(value);
+                                return (date.getMonth() + 1) + '-' + date.getDate();
+                            }
+                        }
+                    },
+                    yAxis: {
+                        type: 'category',
+                        data: categories,
+                        axisLabel: {
+                            interval: 0
+                        }
+                    },
+                    series: [
+                        {
+                            type: 'custom',
+                            name: '甘特图',
+                            renderItem: function(params, api) {
+                                const categoryIndex = api.value(0);
+                                const start = api.coord([api.value(1), categoryIndex]);
+                                const end = api.coord([api.value(2), categoryIndex]);
+                                const height = api.size([0, 1])[1] * 0.6;
+
+                                const rectShape = echarts.graphic.clipRectByRect({
+                                    x: start[0],
+                                    y: start[1] - height / 2,
+                                    width: end[0] - start[0],
+                                    height: height
+                                }, {
+                                    x: params.coordSys.x,
+                                    y: params.coordSys.y,
+                                    width: params.coordSys.width,
+                                    height: params.coordSys.height
+                                });
+
+                                return rectShape && {
+                                    type: 'rect',
+                                    transition: ['shape'],
+                                    shape: rectShape,
+                                    style: {
+                                        fill: api.style().color
+                                    }
+                                };
+                            },
+                            encode: {
+                                x: [1, 2],
+                                y: 0
+                            },
+                            data: ganttData
+                        }
+                    ]
+                };
+
+                // 设置配置并渲染
+                chart.setOption(option);
+
+                console.log('ECharts测试甘特图创建成功！');
+                console.log('甘特图实例:', chart);
+
+                // 响应式调整
+                window.addEventListener('resize', function() {
+                    chart.resize();
+                });
+
+            } catch (error) {
+                console.error('ECharts测试甘特图创建失败:', error);
+                ganttContainer.innerHTML = `
+                    <div style="padding: 20px; color: #f44336; text-align: center;">
+                        <h3>甘特图创建失败</h3>
+                        <p>错误信息: ${error.message}</p>
+                        <p style="font-size: 12px; color: #666;">请查看浏览器控制台获取详细错误信息</p>
+                    </div>
+                `;
+            }
+        }
+
+        // 页面加载完成后执行测试
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('页面加载完成，开始测试...');
+            console.log('echarts 变量:', typeof echarts);
+
+            if (checkEChartsLibrary()) {
+                renderTestGantt();
+            }
+        });
+    </script>
+</body>
+</html>
